@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "NYXORA Exam Prep",
+  "short_name": "NYXORA",
+  "description": "WAEC, NECO and JAMB exam preparation that works offline.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#08080D",
+  "theme_color": "#08080D",
+  "icons": [
+    {
+      "src": "icon-512.png",
+      "sizes": "192x192 512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
