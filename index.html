@@ -569,25 +569,25 @@ header{padding-top:env(safe-area-inset-top)}nav.fixed.bottom-0{padding-bottom:en
   <!-- Mobile Bottom Navigation Bar -->
   <nav class="lg:hidden fixed bottom-0 inset-x-0 z-30 ella-surface border-t" aria-label="Primary Mobile Navigation">
     <div class="grid grid-cols-5 h-16">
-      <button onclick="navigate('dashboard')" data-mnav="dashboard" class="mnav-btn flex flex-col items-center justify-center gap-0.5 text-[11px] font-medium" style="color: rgb(167, 139, 250);">
+      <button onclick="navigate('dashboard')" data-mnav="dashboard" aria-label="Home" class="mnav-btn flex flex-col items-center justify-center gap-0.5 text-[11px] font-medium min-h-[48px]" style="color: rgb(167, 139, 250);">
         <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path></svg>
         <span>Home</span>
       </button>
-      <button onclick="navigate('exams')" data-mnav="exams" class="mnav-btn flex flex-col items-center justify-center gap-0.5 text-[11px] font-medium" style="color: var(--text-muted);">
-        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path></svg>
-        <span>Study</span>
-      </button>
-      <button onclick="navigate('practice-setup')" data-mnav="practice-setup" class="mnav-btn flex flex-col items-center justify-center gap-0.5 text-[11px] font-medium" style="color: var(--text-muted);">
+      <button onclick="navigate('practice-setup')" data-mnav="practice-setup" aria-label="Practice" class="mnav-btn flex flex-col items-center justify-center gap-0.5 text-[11px] font-medium min-h-[48px]" style="color: var(--text-muted);">
         <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"></path></svg>
         <span>Practice</span>
       </button>
-      <button onclick="navigate('ai-tutor')" data-mnav="ai-tutor" class="mnav-btn flex flex-col items-center justify-center gap-0.5 text-[11px] font-medium" style="color: var(--text-muted);">
+      <button onclick="navigate('ai-tutor')" data-mnav="ai-tutor" aria-label="Ask AI" class="mnav-btn flex flex-col items-center justify-center gap-0.5 text-[11px] font-medium min-h-[48px]" style="color: var(--text-muted);">
         <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"></path></svg>
-        <span>NYXORA AI</span>
+        <span>Ask AI</span>
       </button>
-      <button onclick="navigate('performance')" data-mnav="performance" class="mnav-btn flex flex-col items-center justify-center gap-0.5 text-[11px] font-medium" style="color: var(--text-muted);">
-        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path></svg>
-        <span>Stats</span>
+      <button onclick="navigate('live-room')" data-mnav="live-room" aria-label="Live Room" class="mnav-btn flex flex-col items-center justify-center gap-0.5 text-[11px] font-medium min-h-[48px]" style="color: var(--text-muted);">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5.636 18.364a9 9 0 010-12.728m12.728 0a9 9 0 010 12.728m-9.9-2.829a5 5 0 010-7.07m7.072 0a5 5 0 010 7.07M13 12a1 1 0 11-2 0 1 1 0 012 0z"></path></svg>
+        <span>Live Room</span>
+      </button>
+      <button onclick="navigate('settings')" data-mnav="settings" aria-label="Settings" class="mnav-btn flex flex-col items-center justify-center gap-0.5 text-[11px] font-medium min-h-[48px]" style="color: var(--text-muted);">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065zM15 12a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+        <span>Settings</span>
       </button>
     </div>
   </nav>
@@ -8756,6 +8756,7 @@ THEORY_QUESTIONS.push(...JSON.parse("[{\"id\": \"neco_th_gap001\", \"exam\": \"N
       { id: 'practice-setup', label: 'Practice & Mock Exams', icon: 'M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4' },
       { id: 'theory', label: 'Theory Practice', icon: 'M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z' },
       { id: 'ai-tutor', label: 'AI Tutor — NYXORA', icon: 'M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z' },
+      { id: 'live-room', label: 'Live Room', icon: 'M5.636 18.364a9 9 0 010-12.728m12.728 0a9 9 0 010 12.728m-9.9-2.829a5 5 0 010-7.07m7.072 0a5 5 0 010 7.07M13 12a1 1 0 11-2 0 1 1 0 012 0z' },
       { id: 'study-plan', label: 'Study Plan', icon: 'M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z' },
       { id: 'performance', label: 'My Performance', icon: 'M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z' },
       { id: 'history', label: 'Study History', icon: 'M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z' },
@@ -8892,6 +8893,7 @@ THEORY_QUESTIONS.push(...JSON.parse("[{\"id\": \"neco_th_gap001\", \"exam\": \"N
         'quiz-result': { title: 'Session Results', fn: renderQuizResult },
         theory: { title: 'Theory Practice', fn: renderTheory },
         'ai-tutor': { title: 'AI Tutor — NYXORA', fn: renderAITutor },
+        'live-room': { title: 'Live Room', fn: renderLiveRoom },
         'study-plan': { title: 'Study Plan', fn: renderStudyPlan },
         performance: { title: 'My Performance', fn: renderPerformance },
         history: { title: 'Study History', fn: renderHistory },
@@ -10838,6 +10840,7 @@ THEORY_QUESTIONS.push(...JSON.parse("[{\"id\": \"neco_th_gap001\", \"exam\": \"N
       var low=nyxN(text).toLowerCase();
       var want={mean:/\b(mean|average)\b/.test(low),median:/\bmedian\b/.test(low),mode:/\bmode\b/.test(low),range:/\brange\b/.test(low),sd:/standard deviation|variance/.test(low)};
       if(!(want.mean||want.median||want.mode||want.range||want.sd))return null;
+      if(/average\s+(speed|velocity|acceleration|power|rate)|\b(km|kg|hours?|minutes?|m\/s|litres?|cm|seconds?)\b/.test(low)&&!/\bmean|median|mode\b/.test(low))return null;
       var part=low.replace(/^.*?\b(?:of|:|are|is|for)\b\s*/,'');
       var nums=nyxNumsIn(/\d/.test(part)?part:low);
       if(nums.length<2)return null;
@@ -11159,6 +11162,87 @@ THEORY_QUESTIONS.push(...JSON.parse("[{\"id\": \"neco_th_gap001\", \"exam\": \"N
       return null;
     }
 
+    function nyxSolveWord(text){
+      var t=nyxN(text).toLowerCase().replace(/(\d),(?=\d{3}(?!\d))/g,'$1').replace(/\s+/g,' ');
+      var m,out;
+      m=/sum of (?:the )?(?:two|2) numbers? (?:is|=|equals)\s*([\d.]+).*?(?:difference|diff\.?)\s*(?:is|=|of|equals)?\s*([\d.]+)/.exec(t);
+      if(m){var S=parseFloat(m[1]),D=parseFloat(m[2]),a=(S+D)/2,b=(S-D)/2;return 'Solution (two numbers)\n\nLet the numbers be x and y.\nx + y = '+nyxFmt(S)+' ... (1)\nx − y = '+nyxFmt(D)+' ... (2)\nAdd (1) and (2): 2x = '+nyxFmt(S+D)+', so x = '+nyxFmt(a)+'\nPut in (1): y = '+nyxFmt(S)+' − '+nyxFmt(a)+' = '+nyxFmt(b)+'\n\nAnswer: '+nyxFmt(a)+' and '+nyxFmt(b);}
+      m=/sum of (?:the )?(?:two|2) numbers? (?:is|=|equals)\s*([\d.]+).*?product\s*(?:is|=|of|equals)?\s*([\d.]+)/.exec(t);
+      if(m){var S2=parseFloat(m[1]),P2=parseFloat(m[2]),Dd=S2*S2-4*P2;if(Dd<0)return 'Solution\n\nx² − '+nyxFmt(S2)+'x + '+nyxFmt(P2)+' = 0 has a negative discriminant, so no two real numbers satisfy this.';var r1=(S2+Math.sqrt(Dd))/2,r2=(S2-Math.sqrt(Dd))/2;return 'Solution (two numbers)\n\nThe numbers are the roots of x² − (sum)x + product = 0:\nx² − '+nyxFmt(S2)+'x + '+nyxFmt(P2)+' = 0\nD = '+nyxFmt(S2)+'² − 4('+nyxFmt(P2)+') = '+nyxFmt(Dd)+'\nx = ('+nyxFmt(S2)+' ± √'+nyxFmt(Dd)+') / 2\n\nAnswer: '+nyxNum(r1)+' and '+nyxNum(r2);}
+      m=/(?:divide|share|split|distribute)\s*(?:n\s*|\$)?([\d.]+)\s*(?:[a-z]+\s*){0,3}?(?:in|into|in the)\s*(?:the\s*)?ratio\s*(\d+)\s*:\s*(\d+)(?:\s*:\s*(\d+))?/.exec(t);
+      if(m){
+        var T=parseFloat(m[1]),parts=[m[2],m[3],m[4]].filter(Boolean).map(Number),sum=parts.reduce(function(a,b){return a+b;},0);
+        return 'Solution (sharing in a ratio)\n\nTotal parts = '+parts.join(' + ')+' = '+sum+'\nOne part = '+nyxFmt(T)+' ÷ '+sum+' = '+nyxNum(T/sum)+'\n'+parts.map(function(p,i){return 'Share '+(i+1)+' = '+p+' × '+nyxFmt(T/sum)+' = '+nyxNum(p*T/sum);}).join('\n')+'\n\nAnswer: '+parts.map(function(p){return nyxNum(p*T/sum);}).join(', ');
+      }
+      m=/ratio of (?:the )?([a-z]+) to (?:the )?([a-z]+)\s*(?:[a-z]+\s+){0,5}?(?:is|=|:)?\s*(\d+)\s*:\s*(\d+)/.exec(t);
+      if(m){
+        var n1=m[1],n2=m[2],a1=parseFloat(m[3]),a2=parseFloat(m[4]);
+        var nums=nyxNumsIn(t.replace(m[0],' ')).filter(function(x){return x>0;});
+        var ask=/how many\s+(?:([a-z]+)\s+)?(?:are there|are|is)?\s*([a-z]+)?/.exec(t);
+        if(nums.length&&ask){
+          var total=Math.max.apply(null,nums),partsum=a1+a2,which=null;
+          var tail=t.slice(t.indexOf('how many'));
+          if(tail.indexOf(n2)>-1&&tail.indexOf(n1)===-1)which=2;else if(tail.indexOf(n1)>-1&&tail.indexOf(n2)===-1)which=1;
+          if(which){
+            var one=total/partsum;
+            return 'Solution (ratio)\n\n'+n1+' : '+n2+' = '+a1+' : '+a2+'\nTotal parts = '+a1+' + '+a2+' = '+partsum+'\nOne part = '+nyxFmt(total)+' ÷ '+partsum+' = '+nyxNum(one)+'\nNumber of '+(which===1?n1:n2)+' = '+(which===1?a1:a2)+' × '+nyxFmt(one)+' = '+nyxNum((which===1?a1:a2)*one)+'\n\nAnswer: '+nyxNum((which===1?a1:a2)*one);
+          }
+        }
+      }
+      m=/(\d+)\s+(men|workers|women|boys|girls|machines|pumps|taps|persons|people|labourers|builders|farmers)\b.*?(\d+)\s+(days|hours|weeks|minutes|months)\b.*?(\d+)\s+\2/.exec(t);
+      if(m&&/(how many|how long|how much time)/.test(t)){
+        var w1=+m[1],d1=+m[3],w2=+m[5],ans=w1*d1/w2;
+        return 'Solution (inverse proportion)\n\nMore '+m[2]+' means fewer '+m[4]+', so '+m[2]+' × '+m[4]+' stays the same.\n'+w1+' × '+d1+' = '+nyxFmt(w1*d1)+' ('+m[2]+'-'+m[4]+' of work)\n'+w2+' × time = '+nyxFmt(w1*d1)+'\ntime = '+nyxFmt(w1*d1)+' ÷ '+w2+' = '+nyxNum(ans)+' '+m[4]+'\n\nAnswer: '+nyxNum(ans)+' '+m[4];
+      }
+      m=/(?:fencing|rope|wire|string|perimeter)\D{0,30}?([\d.]+)\s*m\b/.exec(t)||/([\d.]+)\s*m\s*of\s*(?:fencing|rope|wire|string)/.exec(t);
+      if(m&&/rectang|enclose|field|plot|garden/.test(t)&&/maxim/.test(t)&&/area/.test(t)||(m&&/maximum area/.test(t))){
+        var P=parseFloat(m[1]),s=P/4;
+        return 'Solution (maximum area)\n\nFor a fixed perimeter, a rectangle has the largest area when it is a square.\nPerimeter = '+nyxFmt(P)+' so each side = '+nyxFmt(P)+' ÷ 4 = '+nyxNum(s)+' m\nMaximum area = '+nyxNum(s)+'² = '+nyxNum(s*s)+' m²\n(Check with calculus: with width x, area = x('+nyxFmt(P/2)+' − x), which is greatest at x = '+nyxFmt(P/4)+'.)\n\nAnswer: '+nyxNum(s)+' m by '+nyxNum(s)+' m, area '+nyxNum(s*s)+' m²';
+      }
+      m=/(?:ladder|rope|pole|wire|plank)\D{0,40}?([\d.]+)\s*m\b/.exec(t);
+      var ang=/([\d.]+)\s*(?:deg|degrees)/.exec(t);
+      if(m&&ang&&/ground|horizontal|floor/.test(t)&&/how high|height|how far|distance/.test(t)){
+        var Ln=parseFloat(m[1]),th=parseFloat(ang[1]),rad=th*Math.PI/180;
+        if(/how far|from the (?:wall|base)|distance/.test(t)&&!/how high/.test(t))return 'Solution (trigonometry)\n\nThe base distance is adjacent to the angle, and the ladder is the hypotenuse.\ncos '+nyxFmt(th)+'° = x ÷ '+nyxFmt(Ln)+'\nx = '+nyxFmt(Ln)+' × cos '+nyxFmt(th)+'° = '+nyxNum(Ln*Math.cos(rad))+' m\n\nAnswer: '+nyxNum(Ln*Math.cos(rad))+' m';
+        return 'Solution (trigonometry)\n\nThe height is opposite the angle, and the ladder is the hypotenuse.\nsin '+nyxFmt(th)+'° = h ÷ '+nyxFmt(Ln)+'\nh = '+nyxFmt(Ln)+' × sin '+nyxFmt(th)+'° = '+nyxNum(Ln*Math.sin(rad))+' m\n\nAnswer: '+nyxNum(Ln*Math.sin(rad))+' m';
+      }
+      m=/angle of (elevation|depression)[\s\S]{0,120}?([\d.]+)\s*(?:deg|degrees)/.exec(t);
+      if(m){
+        var th2=parseFloat(m[2]),rad2=th2*Math.PI/180,dm=/(?:distance|away|from (?:the|its) (?:foot|base))\D{0,25}?([\d.]+)\s*m\b|([\d.]+)\s*m\s*(?:away|from (?:the|its) (?:foot|base))/.exec(t);
+        if(dm&&/height|how tall|how high/.test(t)){var d=parseFloat(dm[1]||dm[2]);return 'Solution (angle of '+m[1]+')\n\ntan θ = opposite ÷ adjacent = height ÷ distance\nheight = '+nyxFmt(d)+' × tan '+nyxFmt(th2)+'° = '+nyxNum(d*Math.tan(rad2))+' m\n\nAnswer: '+nyxNum(d*Math.tan(rad2))+' m';}
+      }
+      m=/(\d+)\s+([a-z]+)\s*(?:balls?|marbles?|beads?|cards?|pens?|sweets?)?\s*(?:,|and)\s*(\d+)\s+([a-z]+)(?:\s*(?:balls?|marbles?|beads?|cards?|pens?|sweets?))?(?:\s*(?:,|and)\s*(\d+)\s+([a-z]+))?/.exec(t);
+      if(m&&/probab|chance/.test(t)&&/(two|2|both|second|twice|one after)/.test(t)){
+        var cols=[[m[2],+m[1]],[m[4],+m[3]]];if(m[5])cols.push([m[6],+m[5]]);
+        var N=cols.reduce(function(a,c){return a+c[1];},0);
+        var repl=/with replacement|replac(?:ed|ing) (?:each|the)/.test(t)&&!/without replacement|not replaced|no replacement/.test(t);
+        var pick=null;cols.forEach(function(c){if(new RegExp('both\\s+(?:balls?\\s+)?(?:are\\s+)?'+c[0]+'|two\\s+'+c[0]+'|2\\s+'+c[0]).test(t))pick=c;});
+        if(pick){
+          var p1=pick[1]/N,p2=repl?pick[1]/N:(pick[1]-1)/(N-1),pr=p1*p2,fr=Math.round(pr*N*N*(N-1)*1e3)/1e3;
+          var frac=repl?pick[1]*pick[1]+'/'+(N*N):(pick[1]*(pick[1]-1))+'/'+(N*(N-1));
+          return 'Solution (probability)\n\nTotal = '+cols.map(function(c){return c[1]+' '+c[0];}).join(' + ')+' = '+N+'\nP(first '+pick[0]+') = '+pick[1]+'/'+N+'\nP(second '+pick[0]+') = '+(repl?pick[1]+'/'+N+' (with replacement)':(pick[1]-1)+'/'+(N-1)+' (without replacement)')+'\nP(both) = '+frac+' = '+nyxNum(pr)+'\n\nAnswer: '+(nyxFrac(pr)||nyxFmt(pr));
+        }
+      }
+      m=/(?:bought|purchased|cost(?:s|ing)?|buys)\D{0,50}?(?:for|at)\s*(?:n\s*|\$)?([\d.]+)\D{0,60}?(?:sold|sells|selling|sale)\D{0,30}?(?:for|at)\s*(?:n\s*|\$)?([\d.]+)/.exec(t);
+      if(m){
+        var cp=parseFloat(m[1]),sp=parseFloat(m[2]),dif=sp-cp,pc=Math.abs(dif)/cp*100;
+        return 'Solution (profit and loss)\n\nCost price = '+nyxFmt(cp)+', selling price = '+nyxFmt(sp)+'\n'+(dif>=0?'Profit':'Loss')+' = '+nyxFmt(Math.abs(dif))+'\n'+(dif>=0?'Percentage profit':'Percentage loss')+' = '+nyxFmt(Math.abs(dif))+' ÷ '+nyxFmt(cp)+' × 100 = '+nyxNum(pc)+'%\n\nAnswer: '+nyxNum(pc)+'% '+(dif>=0?'profit':'loss');
+      }
+      m=/([\d.]+)\s*(?:m|cm|km)?\s*long\D{0,15}?([\d.]+)\s*(?:m|cm|km)?\s*(?:wide|broad)/.exec(t);
+      if(m&&/perimeter|area/.test(t)){
+        var Lg=parseFloat(m[1]),Wd=parseFloat(m[2]);
+        if(/perimeter/.test(t))return 'Solution (rectangle)\n\nPerimeter = 2(length + width) = 2('+nyxFmt(Lg)+' + '+nyxFmt(Wd)+') = '+nyxNum(2*(Lg+Wd))+'\n\nAnswer: '+nyxNum(2*(Lg+Wd));
+        return 'Solution (rectangle)\n\nArea = length × width = '+nyxFmt(Lg)+' × '+nyxFmt(Wd)+' = '+nyxNum(Lg*Wd)+'\n\nAnswer: '+nyxNum(Lg*Wd);
+      }
+      m=/([\d.]+)\s*(km|m)\s*(?:in|within|for|took)\s*([\d.]+)\s*(hours?|hrs?|h|minutes?|mins?|seconds?|secs?|s)\b/.exec(t);
+      if(m&&/average speed|speed|how fast/.test(t)&&/km\/h|kilometres per hour|km per hour|m\/s|metres per second/.test(t)){
+        var dist=parseFloat(m[1]),tm=parseFloat(m[3]),unitT=m[4][0],distM=m[2]==='km'?dist*1000:dist,tmS=unitT==='h'?tm*3600:unitT==='m'?tm*60:tm;
+        var vms=distM/tmS,wantKmh=/km\/h|kilometres per hour|km per hour/.test(t);
+        return 'Solution (speed)\n\nSpeed = distance ÷ time = '+nyxFmt(dist)+' '+m[2]+' ÷ '+nyxFmt(tm)+' '+m[4]+'\n'+(wantKmh?'= '+nyxNum(vms*3.6)+' km/h (which is '+nyxNum(vms)+' m/s)':'= '+nyxNum(vms)+' m/s (which is '+nyxNum(vms*3.6)+' km/h)')+'\n\nAnswer: '+(wantKmh?nyxNum(vms*3.6)+' km/h':nyxNum(vms)+' m/s');
+      }
+      return null;
+    }
+
     var NYX_UNITS=[
       ['j\\/kg\\s*(?:k|°c|deg\\s*c|c)\\b','c',1],['km\\/h|kmh|kph','speed',1/3.6],['m\\/s\\^?2|m\\/s²|ms-2|m\\s*s\\^-2','a',1],['m\\/s|ms-1','speed',1],
       ['kg\\/m\\^?3|kgm-3','rho',1],['g\\/cm\\^?3','rho',1000],['kj','W',1000],['mj','W',1e6],['kw','P',1000],['watts?|w','P',1],['joules?|j','W',1],
@@ -11300,7 +11384,7 @@ THEORY_QUESTIONS.push(...JSON.parse("[{\"id\": \"neco_th_gap001\", \"exam\": \"N
     function nyxSolve(text){
       var raw=String(text||'').trim();
       if(!raw||raw.length>400||!/[0-9]|\u222b|factorial|permutation|combination/i.test(raw))return null;
-      var fns=[nyxSolveBase,nyxSolveNumberTheory,nyxSolveStdForm,nyxSolveSurd,nyxSolveLogBase,nyxSolveCounting,nyxSolveStats,nyxSolveInterest,nyxSolveCalculus,nyxSolveSimul,nyxSolveEquation,nyxSolvePercent,nyxSolveGeometry,nyxSolveChem,nyxSolvePhysics,nyxSolveExpression];
+      var fns=[nyxSolveBase,nyxSolveNumberTheory,nyxSolveStdForm,nyxSolveSurd,nyxSolveLogBase,nyxSolveCounting,nyxSolveWord,nyxSolveStats,nyxSolveInterest,nyxSolveCalculus,nyxSolveSimul,nyxSolveEquation,nyxSolvePercent,nyxSolveGeometry,nyxSolveChem,nyxSolvePhysics,nyxSolveExpression];
       for(var i=0;i<fns.length;i++){
         try{var r=fns[i](raw);if(r)return r;}catch(e){}
       }
@@ -11403,7 +11487,7 @@ THEORY_QUESTIONS.push(...JSON.parse("[{\"id\": \"neco_th_gap001\", \"exam\": \"N
       }
       var found=nyxLocalAnswer(q,3);
       if(found)return lead+'Closest questions and answers in the bank:\n\n'+found;
-      if(/\d/.test(q))return lead+'I could not work that out automatically. I can solve these offline, step by step:\n- Equations: "solve 2x^2 - 8 = 0", "solve 3x + 5 = 20"\n- Simultaneous equations: "solve x + y = 5 and 2x - y = 4"\n- Mean, median, mode, range of a list of numbers\n- Percentages, profit and loss, simple and compound interest\n- Differentiation and integration of polynomials\n- Number bases, HCF, LCM, prime factors, surds, logs, standard form\n- Area, volume and Pythagoras\n- Physics formulas with units (force, speed, work, power, Ohm\'s law, density, pressure, waves)\n- Moles and molar mass, for example "moles in 49 g of H2SO4"\nWrite the numbers and units clearly. For other problems, switch on the live AI in Settings.';
+      if(/\d/.test(q))return lead+'I could not work that out automatically. I can solve these offline, step by step:\n- Equations: "solve 2x^2 - 8 = 0", "solve 3x + 5 = 20"\n- Simultaneous equations: "solve x + y = 5 and 2x - y = 4"\n- Mean, median, mode, range of a list of numbers\n- Word problems: profit and loss, ratio sharing, men and days, two numbers, fencing, ladders, probability with balls, speed\n- Percentages, simple and compound interest\n- Differentiation and integration of polynomials\n- Number bases, HCF, LCM, prime factors, surds, logs, standard form\n- Area, volume and Pythagoras\n- Physics formulas with units (force, speed, work, power, Ohm\'s law, density, pressure, waves)\n- Moles and molar mass, for example "moles in 49 g of H2SO4"\nWrite the numbers and units clearly. For other problems, switch on the live AI in Settings.';
       return null;
     }
     function nyxLocalAnswer(text,max){
@@ -12112,7 +12196,251 @@ THEORY_QUESTIONS.push(...JSON.parse("[{\"id\": \"neco_th_gap001\", \"exam\": \"N
       renderNav();
       renderView();
     };
-  </script>
+  
+/* ===== NYXORA LIVE ROOMS (step 1: screens + logic; needs Firebase config to go online) ===== */
+const NYX_FIREBASE_CONFIG = {
+  apiKey: "AIzaSyC8GneaWWuVqeP8mmjksR7nS15VH-7plqI",
+  authDomain: "nxyora-d84e2.firebaseapp.com",
+  databaseURL: "https://nxyora-d84e2-default-rtdb.firebaseio.com",
+  projectId: "nxyora-d84e2",
+  storageBucket: "nxyora-d84e2.firebasestorage.app",
+  messagingSenderId: "715800412302",
+  appId: "1:715800412302:web:6e1088bb34a011765289df"
+};
+const LR = { db:null, uid:null, off:0, code:'', nick:'', host:false, tab:'chat', members:{}, chat:[], quiz:null, answers:{}, refs:[], timers:[], busy:false, lastMsg:0, loading:null };
+function lrNow(){ return Date.now() + LR.off; }
+function lrCfgOK(){ return !!(NYX_FIREBASE_CONFIG && NYX_FIREBASE_CONFIG.apiKey && NYX_FIREBASE_CONFIG.databaseURL); }
+function lrLoadScript(src){ return new Promise((res,rej)=>{ const s=document.createElement('script'); s.src=src; s.onload=res; s.onerror=()=>rej(new Error('Could not load live-room service. Check your internet.')); document.head.appendChild(s); }); }
+async function lrInit(){
+  if (LR.db && LR.uid) return;
+  if (!lrCfgOK()) throw new Error('Live rooms are not switched on yet.');
+  if (!navigator.onLine) throw new Error('You are offline. Connect to the internet to use Live Room.');
+  if (!window.firebase) {
+    const v='10.12.2', b='https://www.gstatic.com/firebasejs/'+v+'/';
+    await lrLoadScript(b+'firebase-app-compat.js');
+    await Promise.all([lrLoadScript(b+'firebase-auth-compat.js'), lrLoadScript(b+'firebase-database-compat.js')]);
+  }
+  if (!firebase.apps.length) firebase.initializeApp(NYX_FIREBASE_CONFIG);
+  const cred = await firebase.auth().signInAnonymously();
+  LR.uid = cred.user.uid;
+  LR.db = firebase.database();
+  LR.db.ref('.info/serverTimeOffset').on('value', s => { LR.off = s.val() || 0; });
+}
+function lrCleanNick(n){ return String(n||'').replace(/[^A-Za-z0-9 _]/g,'').replace(/\s+/g,' ').trim().slice(0,16); }
+function lrCode(){ const c='ABCDEFGHJKLMNPQRSTUVWXYZ23456789'; let s=''; for(let i=0;i<5;i++) s+=c[Math.floor(Math.random()*c.length)]; return s; }
+function lrCleanCode(c){ return String(c||'').toUpperCase().replace(/[^A-Z0-9]/g,'').slice(0,8); }
+
+function renderLiveRoom(){
+  if (LR.code) { setTimeout(lrShell,0); return '<div id="lr-root" class="max-w-xl mx-auto"></div>'; }
+  const ok = lrCfgOK();
+  const nick = escapeHTML(LS.getItem('nyx_nick') || '');
+  return `
+  <div id="lr-root" class="max-w-xl mx-auto space-y-4">
+    <div>
+      <h2 class="font-bold text-xl">Live Room</h2>
+      <p class="text-sm" style="color: var(--text-muted);">Study live with friends. Nicknames only.</p>
+    </div>
+    ${ok ? '' : '<div class="ella-card p-4 text-sm" role="status"><b>Coming soon.</b> Live rooms will switch on in the next update. Everything else works as normal.</div>'}
+    <div class="ella-card p-4 space-y-3">
+      <label for="lr-nick" class="text-sm font-semibold">Your nickname</label>
+      <input id="lr-nick" maxlength="16" value="${nick}" placeholder="e.g. Tunde" autocomplete="off" class="ella-input w-full px-3.5 py-3 text-base min-h-[48px]" />
+      <label for="lr-code" class="text-sm font-semibold">Room code</label>
+      <input id="lr-code" maxlength="8" placeholder="e.g. K7P2Q" autocomplete="off" autocapitalize="characters" class="ella-input w-full px-3.5 py-3 text-base min-h-[48px] uppercase tracking-widest" />
+      <button onclick="lrJoin()" ${ok?'':'disabled'} class="ella-btn-primary w-full px-4 py-3 text-base min-h-[48px] ${ok?'':'opacity-50'}">Join Room</button>
+      <button onclick="lrCreate()" ${ok?'':'disabled'} class="ella-btn-ghost w-full px-4 py-3 text-base min-h-[48px] ${ok?'':'opacity-50'}">+ Create Room</button>
+      <p id="lr-msg" class="text-sm" role="alert" style="color:#f87171;"></p>
+    </div>
+    <div class="ella-card p-4 text-xs" style="color: var(--text-muted);">Be kind. Never share your phone number or full name. Hosts can remove people, and anyone can report a message.</div>
+  </div>`;
+}
+function lrErr(m){ const e=document.getElementById('lr-msg'); if(e) e.textContent=m; else showToast(m,'error'); }
+function lrReadNick(){ const n=lrCleanNick((document.getElementById('lr-nick')||{}).value); if(n.length<2){ lrErr('Enter a nickname of at least 2 letters or numbers.'); return null; } LS.setItem('nyx_nick', n); return n; }
+
+async function lrCreate(){
+  if (LR.busy) return; const nick=lrReadNick(); if(!nick) return; LR.busy=true; lrErr('Creating room...');
+  try {
+    await lrInit();
+    let code='', made=false;
+    for (let i=0;i<6 && !made;i++){
+      code = lrCode();
+      const r = await LR.db.ref('rooms/'+code).transaction(cur => cur === null ? { host: LR.uid, created: Date.now(), status:'lobby' } : undefined);
+      made = r.committed;
+    }
+    if (!made) throw new Error('Could not create a room. Try again.');
+    await lrEnter(code, nick, true);
+  } catch(e){ lrErr(e.message || 'Something went wrong.'); }
+  LR.busy=false;
+}
+async function lrJoin(){
+  if (LR.busy) return; const nick=lrReadNick(); if(!nick) return;
+  const code=lrCleanCode((document.getElementById('lr-code')||{}).value);
+  if (code.length<4){ lrErr('Enter the room code.'); return; }
+  LR.busy=true; lrErr('Joining...');
+  try { await lrInit(); await lrEnter(code, nick, false); }
+  catch(e){ lrErr(e.message || 'Something went wrong.'); }
+  LR.busy=false;
+}
+async function lrEnter(code, nick, asHost){
+  const room = await LR.db.ref('rooms/'+code).once('value');
+  if (!room.exists()) throw new Error('Room not found. Check the code.');
+  const rv = room.val();
+  if ((rv.kicked||{})[LR.uid]) throw new Error('You were removed from this room.');
+  if (Object.keys(rv.members||{}).length >= 30 && !(rv.members||{})[LR.uid]) throw new Error('This room is full (30 people).');
+  const taken = Object.entries(rv.members||{}).some(([u,m]) => u!==LR.uid && m.online && String(m.nick).toLowerCase()===nick.toLowerCase());
+  if (taken) throw new Error('That nickname is taken in this room. Pick another.');
+  LR.code=code; LR.nick=nick; LR.host = (rv.host===LR.uid); LR.tab='chat'; LR.members={}; LR.chat=[]; LR.quiz=null; LR.answers={};
+  const me = LR.db.ref('rooms/'+code+'/members/'+LR.uid);
+  const old = (rv.members||{})[LR.uid];
+  await me.update({ nick, online:true, score: old && old.score ? old.score : 0 });
+  me.child('online').onDisconnect().set(false);
+  const R = p => LR.db.ref('rooms/'+code+'/'+p);
+  const on = (ref, ev, fn) => { ref.on(ev, fn); LR.refs.push([ref, ev, fn]); };
+  on(R('members'), 'value', s => { LR.members = s.val() || {}; lrPaint(); });
+  on(R('chat').limitToLast(100), 'value', s => { const a=[]; s.forEach(c => { a.push(Object.assign({k:c.key}, c.val())); }); LR.chat=a; lrPaintChat(); });
+  on(R('quiz'), 'value', s => { LR.quiz = s.val(); lrPaintQuiz(); });
+  on(R('kicked/'+LR.uid), 'value', s => { if (s.val()) { showToast('You were removed from the room by the host.','error'); lrLeave(true); } });
+  LR.timers.push(setInterval(lrTick, 500));
+  lrShell();
+}
+function lrLeave(silent){
+  try { if (LR.db && LR.code) { const o=LR.db.ref('rooms/'+LR.code+'/members/'+LR.uid+'/online'); o.onDisconnect().cancel(); if(!silent) o.set(false); } } catch(e){}
+  LR.refs.forEach(([r,ev,fn]) => { try{ r.off(ev,fn); }catch(e){} }); LR.refs=[];
+  LR.timers.forEach(clearInterval); LR.timers=[];
+  LR.code=''; LR.host=false; LR.quiz=null; LR.chat=[]; LR.members={}; LR.answers={};
+  if (state.view==='live-room') renderView();
+}
+function lrShell(){
+  const root=document.getElementById('lr-root'); if(!root) return;
+  const tabBtn=(id,label)=>`<button onclick="lrTab('${id}')" class="px-4 py-2.5 rounded-xl text-sm font-semibold min-h-[44px] ${LR.tab===id?'ella-btn-primary':'ella-btn-ghost'}">${label}</button>`;
+  let body='';
+  if (LR.tab==='chat') body = `<div id="lr-msgs" class="space-y-2 overflow-y-auto pr-1" style="max-height:48vh;min-height:30vh;" aria-live="polite"></div>
+    <div class="flex gap-2 mt-3"><input id="lr-input" maxlength="300" placeholder="Message the room…" autocomplete="off" onkeydown="if(event.key==='Enter')lrSend()" class="ella-input flex-1 px-3.5 py-3 text-base min-h-[48px]" /><button onclick="lrSend()" class="ella-btn-primary px-4 min-h-[48px] text-sm font-semibold" aria-label="Send message">Send</button></div>`;
+  else if (LR.tab==='quiz') body = '<div id="lr-quiz"></div>';
+  else body = '<div id="lr-people" class="space-y-2"></div>';
+  root.innerHTML = `
+    <div class="space-y-3">
+      <div class="ella-card p-3 flex items-center justify-between gap-2">
+        <div><div class="text-xs" style="color: var(--text-muted);">Room code</div><div class="text-xl font-bold tracking-widest">${escapeHTML(LR.code)}</div><div id="lr-online" class="text-xs" style="color: var(--text-muted);"></div></div>
+        <div class="flex gap-2"><button onclick="lrCopy()" class="ella-btn-ghost px-3 text-sm min-h-[44px]">Copy</button><button onclick="lrLeave()" class="ella-btn-ghost px-3 text-sm min-h-[44px]">Leave</button></div>
+      </div>
+      <div class="flex gap-2">${tabBtn('chat','Chat')}${tabBtn('quiz','Live Quiz')}${tabBtn('people','People')}</div>
+      <div class="ella-card p-3">${body}</div>
+    </div>`;
+  lrPaint();
+}
+function lrTab(t){ LR.tab=t; lrShell(); }
+function lrCopy(){ try{ navigator.clipboard.writeText(LR.code); showToast('Room code copied.','success'); }catch(e){ showToast('Code: '+LR.code,'info'); } }
+function lrPaint(){
+  const ms=Object.entries(LR.members); const on=ms.filter(([u,m])=>m&&m.online&&m.nick).length;
+  const el=document.getElementById('lr-online'); if(el) el.textContent = on+' online';
+  lrPaintPeople(); lrPaintQuiz();
+}
+function lrPaintChat(){
+  const box=document.getElementById('lr-msgs'); if(!box) return;
+  if(!LR.chat.length){ box.innerHTML='<p class="text-sm text-center py-6" style="color: var(--text-muted);">No messages yet. Say hello.</p>'; return; }
+  box.innerHTML = LR.chat.map(m => {
+    const mine = m.uid===LR.uid;
+    return `<div class="flex ${mine?'justify-end':'justify-start'}"><div class="max-w-[85%] rounded-2xl px-3 py-2 text-sm ${mine?'bg-violet-600/40':'bg-white/10'}">
+      <div class="text-[11px] font-semibold" style="color:#c4b5fd;">${mine?'You':escapeHTML(m.nick||'')}</div>
+      <div style="word-break:break-word;">${escapeHTML(m.text||'')}</div>
+      ${mine?'':`<button onclick="lrReport('${m.k}')" class="text-[11px] mt-1 underline" style="color: var(--text-muted);">Report</button>`}
+    </div></div>`; }).join('');
+  box.scrollTop = box.scrollHeight;
+}
+async function lrSend(){
+  const inp=document.getElementById('lr-input'); if(!inp) return;
+  const text=inp.value.trim().slice(0,300); if(!text) return;
+  if (Date.now()-LR.lastMsg < 1200){ showToast('Slow down a little.','info'); return; }
+  LR.lastMsg=Date.now(); inp.value='';
+  try { await LR.db.ref('rooms/'+LR.code+'/chat').push({ uid:LR.uid, nick:LR.nick, text, t:firebase.database.ServerValue.TIMESTAMP }); }
+  catch(e){ showToast('Message not sent. Check your connection.','error'); }
+}
+async function lrReport(k){
+  if(!confirm('Report this message to the room host?')) return;
+  try { await LR.db.ref('rooms/'+LR.code+'/reports').push({ msg:k, by:LR.uid, t:firebase.database.ServerValue.TIMESTAMP }); showToast('Reported. Thank you.','success'); }
+  catch(e){ showToast('Could not report. Try again.','error'); }
+}
+function lrPaintPeople(){
+  const box=document.getElementById('lr-people'); if(!box) return;
+  const rows = Object.entries(LR.members).filter(([u,m])=>m&&m.nick).sort((a,b)=>(b[1].score||0)-(a[1].score||0));
+  box.innerHTML = rows.map(([u,m],i)=>`<div class="flex items-center justify-between gap-2 py-1.5">
+    <div class="text-sm"><span style="color: var(--text-muted);">${i+1}.</span> ${escapeHTML(m.nick||'')}${u===LR.uid?' (you)':''} <span class="text-xs" style="color:${m.online?'#34d399':'var(--text-muted)'};">${m.online?'● online':'offline'}</span></div>
+    <div class="flex items-center gap-2"><span class="text-sm font-semibold">${m.score||0} pts</span>
+    ${LR.host && u!==LR.uid ? `<button onclick="lrKick('${u}')" class="ella-btn-ghost px-2.5 text-xs min-h-[40px]">Remove</button>`:''}</div></div>`).join('');
+}
+async function lrKick(u){
+  if(!LR.host || !confirm('Remove this person from the room?')) return;
+  try { await LR.db.ref('rooms/'+LR.code+'/kicked/'+u).set(true); await LR.db.ref('rooms/'+LR.code+'/members/'+u).remove(); }
+  catch(e){ showToast('Could not remove. Try again.','error'); }
+}
+function lrSubjects(){ return [...new Set(state.questions.map(q=>q.subject))].sort(); }
+async function lrStartQuiz(){
+  if(!LR.host) return;
+  const subj=(document.getElementById('lr-subj')||{}).value; const n=parseInt((document.getElementById('lr-n')||{}).value||'5',10);
+  const pool=state.questions.filter(q=>q.subject===subj && Array.isArray(q.options) && q.options.length>=2 && typeof q.correctAnswer==='number');
+  if(pool.length<2){ showToast('Not enough questions in that subject.','error'); return; }
+  const picked=pool.slice().sort(()=>Math.random()-0.5).slice(0,Math.min(n,pool.length));
+  const qs=picked.map(q=>({ q:String(q.question).slice(0,400), o:q.options.map(x=>String(x).slice(0,120)), a:q.correctAnswer, e:String(q.explanation||'').slice(0,300) }));
+  const dur=25;
+  try {
+    await LR.db.ref('rooms/'+LR.code+'/quiz').set({ qs, idx:0, dur, status:'running', subject:subj, endsAt: lrNow()+dur*1000+500 });
+    await Promise.all(Object.keys(LR.members).map(u=>LR.db.ref('rooms/'+LR.code+'/members/'+u+'/score').set(0)));
+  } catch(e){ showToast('Could not start the quiz.','error'); }
+}
+async function lrEndQuiz(){ if(LR.host) try{ await LR.db.ref('rooms/'+LR.code+'/quiz').remove(); }catch(e){} }
+function lrTick(){
+  if (LR.tab==='quiz') lrPaintQuiz();
+  const q=LR.quiz; if(!LR.host || !q || q.status!=='running') return;
+  if (lrNow() > q.endsAt + 4000 && !LR.advancing){
+    LR.advancing=true;
+    const p = (q.idx+1 < q.qs.length) ? LR.db.ref('rooms/'+LR.code+'/quiz').update({ idx:q.idx+1, endsAt: lrNow()+q.dur*1000+500 }) : LR.db.ref('rooms/'+LR.code+'/quiz').update({ status:'done' });
+    p.catch(()=>{}).then(()=>{ LR.advancing=false; });
+  }
+}
+function lrBoard(){
+  const rows=Object.entries(LR.members).filter(([u,m])=>m&&m.nick).sort((a,b)=>(b[1].score||0)-(a[1].score||0)).slice(0,5);
+  return `<div class="mt-3"><div class="text-sm font-semibold mb-1">Leaderboard</div>${rows.map(([u,m],i)=>`<div class="flex justify-between text-sm py-1"><span>${['🥇','🥈','🥉'][i]||(i+1)+'.'} ${escapeHTML(m.nick||'')}${u===LR.uid?' (you)':''}</span><b>${m.score||0} pts</b></div>`).join('')}</div>`;
+}
+function lrPaintQuiz(){
+  const box=document.getElementById('lr-quiz'); if(!box) return;
+  const q=LR.quiz;
+  if(!q){
+    if(!LR.host){ box.innerHTML='<p class="text-sm py-4" style="color: var(--text-muted);">Waiting for the host to start a quiz. Everyone gets the same question at the same time.</p>'+lrBoard(); return; }
+    if(box.dataset.mode==='host-setup') return;
+    box.dataset.mode='host-setup';
+    box.innerHTML=`<div class="space-y-3"><label class="text-sm font-semibold" for="lr-subj">Subject</label><select id="lr-subj" class="ella-input w-full px-3 py-3 text-base min-h-[48px]">${lrSubjects().map(s=>`<option>${escapeHTML(s)}</option>`).join('')}</select>
+    <label class="text-sm font-semibold" for="lr-n">Questions</label><select id="lr-n" class="ella-input w-full px-3 py-3 text-base min-h-[48px]"><option>5</option><option>10</option><option>15</option></select>
+    <button onclick="lrStartQuiz()" class="ella-btn-primary w-full px-4 py-3 text-base min-h-[48px]">Start Live Quiz</button></div>`+lrBoard();
+    return;
+  }
+  box.dataset.mode='';
+  if(q.status==='done'){
+    box.innerHTML=`<div class="text-center py-2"><div class="text-lg font-bold">Quiz finished</div></div>${lrBoard()}${LR.host?'<button onclick="lrEndQuiz()" class="ella-btn-ghost w-full mt-3 px-4 py-3 min-h-[48px] text-sm">New quiz</button>':''}`; return;
+  }
+  const cur=q.qs[q.idx]; const left=Math.max(0,Math.ceil((q.endsAt-lrNow())/1000)); const open=lrNow()<q.endsAt;
+  const mine=(LR.answers[q.idx]);
+  const opts=cur.o.map((t,i)=>{
+    let cls='ella-btn-ghost'; let mark='';
+    if(!open){ if(i===cur.a){cls='ella-btn-primary'; mark=' ✓ Correct';} else if(mine===i){mark=' ✗ Your answer';} }
+    else if(mine===i){ cls='ella-btn-primary'; mark=' (locked in)'; }
+    return `<button ${(!open||mine!==undefined)?'disabled':''} onclick="lrAnswer(${q.idx},${i})" class="${cls} w-full text-left px-4 py-3 text-base min-h-[48px]">${String.fromCharCode(65+i)}. ${escapeHTML(t)}${mark}</button>`;}).join('<div class="h-2"></div>');
+  box.innerHTML=`<div class="flex justify-between text-sm mb-2"><span>Question ${q.idx+1} of ${q.qs.length}</span><b>${open?left+'s':'Time up'}</b></div>
+    <div class="font-semibold mb-3" style="word-break:break-word;">${escapeHTML(cur.q)}</div>${opts}
+    ${!open&&cur.e?`<p class="text-xs mt-3" style="color: var(--text-muted);">${escapeHTML(cur.e)}</p>`:''}${lrBoard()}
+    ${LR.host?'<button onclick="lrEndQuiz()" class="ella-btn-ghost w-full mt-3 px-4 py-2 min-h-[44px] text-xs">End quiz</button>':''}`;
+}
+async function lrAnswer(idx, choice){
+  const q=LR.quiz; if(!q||q.idx!==idx||LR.answers[idx]!==undefined||lrNow()>=q.endsAt) return;
+  LR.answers[idx]=choice; lrPaintQuiz();
+  const right = choice===q.qs[idx].a; const secs=Math.max(0,(q.endsAt-lrNow())/1000);
+  const pts = right ? 100 + Math.round(secs*4) : 0;
+  try {
+    await LR.db.ref('rooms/'+LR.code+'/answers/'+idx+'/'+LR.uid).set({ c:choice, t:firebase.database.ServerValue.TIMESTAMP });
+    if(pts) await LR.db.ref('rooms/'+LR.code+'/members/'+LR.uid+'/score').transaction(s=>(s||0)+pts);
+  } catch(e){ showToast('Answer not saved. Check your connection.','error'); }
+}
+
+</script>
 
 
 </body></html>

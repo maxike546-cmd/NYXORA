@@ -1,0 +1,24 @@
+{
+  "rules": {
+    "rooms": {
+      "$room": {
+        ".read": "auth != null",
+        ".write": "auth != null && !data.exists()",
+        "host": { ".validate": "newData.val() === auth.uid" },
+        "status": { ".write": "auth != null && auth.uid === root.child('rooms').child($room).child('host').val()" },
+        "quiz": { ".write": "auth != null && auth.uid === root.child('rooms').child($room).child('host').val()" },
+        "kicked": { "$u": { ".write": "auth != null && auth.uid === root.child('rooms').child($room).child('host').val()" } },
+        "members": { "$u": {
+          ".write": "auth != null && (auth.uid === $u || auth.uid === root.child('rooms').child($room).child('host').val())",
+          "nick": { ".validate": "newData.isString() && newData.val().length >= 2 && newData.val().length <= 16" }
+        } },
+        "chat": { "$m": {
+          ".write": "auth != null && !data.exists() && newData.child('uid').val() === auth.uid",
+          "text": { ".validate": "newData.isString() && newData.val().length <= 300" }
+        } },
+        "answers": { "$i": { "$u": { ".write": "auth != null && auth.uid === $u" } } },
+        "reports": { "$r": { ".write": "auth != null && !data.exists()" } }
+      }
+    }
+  }
+}
