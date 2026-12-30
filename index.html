@@ -12108,7 +12108,22 @@ THEORY_QUESTIONS.push(...JSON.parse("[{\"id\": \"neco_th_gap001\", \"exam\": \"N
 
     
 
-    if ('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('sw.js', { scope: './' }).catch(() => {});
+    if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
+      navigator.serviceWorker.register('sw.js', { scope: './', updateViaCache: 'none' }).then(reg => {
+        const check = () => { try { reg.update(); } catch (e) {} };
+        check();
+        document.addEventListener('visibilitychange', () => { if (!document.hidden) check(); });
+        setInterval(check, 10 * 60 * 1000);
+      }).catch(() => {});
+      let hadController = !!navigator.serviceWorker.controller, reloaded = false;
+      navigator.serviceWorker.addEventListener('controllerchange', () => {
+        if (!hadController) { hadController = true; return; }
+        if (reloaded) return;
+        const busy = (typeof LR !== 'undefined' && LR && LR.code) || (typeof state !== 'undefined' && state && state.view === 'quiz-run');
+        if (busy) { try { showToast('New version ready. It will load next time you open NYXORA.', 'success'); } catch (e) {} return; }
+        reloaded = true; location.reload();
+      });
+    }
 
     window.onload = function () {
       upgradeBank();
@@ -12276,7 +12291,7 @@ async function lrEnter(code, nick, asHost){
   if (taken) throw new Error('That nickname is taken in this room. Pick another.');
   LS.setItem('nyx_lastroom', code);
   try { const rl=await LR.db.ref('roomList/'+code).once('value'); LR.name=(rl.val()||{}).name||''; } catch(e3){ LR.name=LR.name||''; }
-  LR.code=code; LR.nick=nick; LR.host = (rv.host===LR.uid); LR.tab='chat'; LR.members={}; LR.chat=[]; LR.quiz=null; LR.answers={};
+  LR.media={}; LR.code=code; LR.nick=nick; LR.host = (rv.host===LR.uid); LR.tab='chat'; LR.members={}; LR.chat=[]; LR.quiz=null; LR.answers={};
   const me = LR.db.ref('rooms/'+code+'/members/'+LR.uid);
   const old = (rv.members||{})[LR.uid];
   await me.update({ nick, online:true, score: old && old.score ? old.score : 0 });
@@ -12291,6 +12306,7 @@ async function lrEnter(code, nick, asHost){
   lrShell();
 }
 function lrLeave(silent){
+  try { if (LR.rec) lrStopRec(false); } catch(e){}
   try { if (LR.db && LR.code) { const o=LR.db.ref('rooms/'+LR.code+'/members/'+LR.uid+'/online'); o.onDisconnect().cancel(); if(!silent) o.set(false); } } catch(e){}
   LR.refs.forEach(([r,ev,fn]) => { try{ r.off(ev,fn); }catch(e){} }); LR.refs=[];
   LR.timers.forEach(clearInterval); LR.timers=[];
@@ -12302,7 +12318,11 @@ function lrShell(){
   const tabBtn=(id,label)=>`<button onclick="lrTab('${id}')" class="px-4 py-2.5 rounded-xl text-sm font-semibold min-h-[44px] ${LR.tab===id?'ella-btn-primary':'ella-btn-ghost'}">${label}</button>`;
   let body='';
   if (LR.tab==='chat') body = `<div id="lr-msgs" class="space-y-2 overflow-y-auto pr-1" style="max-height:48vh;min-height:30vh;" aria-live="polite"></div>
-    <div class="flex gap-2 mt-3"><input id="lr-input" maxlength="300" placeholder="Message the room…" autocomplete="off" onkeydown="if(event.key==='Enter')lrSend()" class="ella-input flex-1 px-3.5 py-3 text-base min-h-[48px]" /><button onclick="lrSend()" class="ella-btn-primary px-4 min-h-[48px] text-sm font-semibold" aria-label="Send message">Send</button></div>`;
+    <div id="lr-rec" class="mt-3 items-center justify-between gap-2 rounded-xl px-3 py-2 text-sm" style="display:none;background:rgba(239,68,68,.18);"><span id="lr-rec-t">● Recording 0:00</span><button onclick="lrStopRec(false)" class="ella-btn-ghost px-3 text-xs min-h-[36px]">Cancel</button></div>
+    <div class="flex gap-2 mt-3"><input type="file" id="lr-file" accept="image/*" style="display:none" onchange="lrPickPhoto(this)" />
+      <button onclick="document.getElementById('lr-file').click()" class="ella-btn-ghost px-3 min-h-[48px] text-lg" aria-label="Send a photo">📷</button>
+      <button id="lr-mic" onclick="lrMic()" class="ella-btn-ghost px-3 min-h-[48px] text-lg" aria-label="Record a voice note">🎤</button>
+      <input id="lr-input" maxlength="300" placeholder="Message the room…" autocomplete="off" onkeydown="if(event.key==='Enter')lrSend()" class="ella-input flex-1 px-3.5 py-3 text-base min-h-[48px]" style="min-width:0;" /><button onclick="lrSend()" class="ella-btn-primary px-4 min-h-[48px] text-sm font-semibold" aria-label="Send message">Send</button></div>`;
   else if (LR.tab==='quiz') body = '<div id="lr-quiz"></div>';
   else body = '<div id="lr-people" class="space-y-2"></div>';
   root.innerHTML = `
@@ -12314,7 +12334,7 @@ function lrShell(){
       <div class="flex gap-2">${tabBtn('chat','Chat')}${tabBtn('quiz','Live Quiz')}${tabBtn('people','People')}</div>
       <div class="ella-card p-3">${body}</div>
     </div>`;
-  lrPaint();
+  lrPaint(); lrRecUI();
 }
 function lrTab(t){ LR.tab=t; lrShell(); }
 function lrCopy(){ try{ navigator.clipboard.writeText(LR.code); showToast('Room code copied.','success'); }catch(e){ showToast('Code: '+LR.code,'info'); } }
@@ -12323,17 +12343,109 @@ function lrPaint(){
   const el=document.getElementById('lr-online'); if(el) el.textContent = on+' online';
   lrPaintPeople(); lrPaintQuiz();
 }
+function lrAudioPlaying(){ const b=document.getElementById('lr-msgs'); return !!(b && [...b.querySelectorAll('audio')].some(a=>!a.paused&&!a.ended)); }
 function lrPaintChat(){
   const box=document.getElementById('lr-msgs'); if(!box) return;
+  if(lrAudioPlaying()){ LR.chatDirty=true; return; }
   if(!LR.chat.length){ box.innerHTML='<p class="text-sm text-center py-6" style="color: var(--text-muted);">No messages yet. Say hello.</p>'; return; }
   box.innerHTML = LR.chat.map(m => {
     const mine = m.uid===LR.uid;
     return `<div class="flex ${mine?'justify-end':'justify-start'}"><div class="max-w-[85%] rounded-2xl px-3 py-2 text-sm ${mine?'bg-violet-600/40':'bg-white/10'}">
       <div class="text-[11px] font-semibold" style="color:#c4b5fd;">${mine?'You':escapeHTML(m.nick||'')}</div>
-      <div style="word-break:break-word;">${escapeHTML(m.text||'')}</div>
+      ${lrMsgBody(m)}
       ${mine?'':`<button onclick="lrReport('${m.k}')" class="text-[11px] mt-1 underline" style="color: var(--text-muted);">Report</button>`}
     </div></div>`; }).join('');
   box.scrollTop = box.scrollHeight;
+}
+const LR_IMG_RE=/^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+\/=]+$/;
+const LR_AUD_RE=/^data:audio\/[a-z0-9.+\-]+(;[a-z0-9=.\-]+)*;base64,[A-Za-z0-9+\/=]+$/i;
+function lrMsgBody(m){
+  if (!m.k || !m.mid || !/^[A-Za-z0-9_\-]+$/.test(String(m.mid))) return `<div style="word-break:break-word;">${escapeHTML(m.text||'')}</div>`;
+  const d=(LR.media||{})[m.mid];
+  if (m.k==='img'){
+    if (d && LR_IMG_RE.test(d)) return `<img src="${d}" alt="Photo from ${escapeHTML(m.nick||'')}" style="max-width:100%;max-height:260px;border-radius:10px;display:block;" />`;
+    return `<button onclick="lrLoadMedia('${m.mid}')" class="text-sm underline">📷 Photo · tap to view</button>`;
+  }
+  if (m.k==='aud'){
+    if (d && LR_AUD_RE.test(d)) return `<audio controls preload="metadata" src="${d}" style="width:220px;max-width:100%;"></audio>`;
+    return `<button onclick="lrLoadMedia('${m.mid}')" class="text-sm underline">🎤 Voice note · tap to load</button>`;
+  }
+  return `<div style="word-break:break-word;">${escapeHTML(m.text||'')}</div>`;
+}
+async function lrLoadMedia(mid){
+  if (!/^[A-Za-z0-9_\-]+$/.test(String(mid))) return;
+  try {
+    const s=await LR.db.ref('rooms/'+LR.code+'/media/'+mid+'/d').once('value');
+    const v=s.val();
+    if (typeof v!=='string'){ showToast('That file is no longer available.','error'); return; }
+    LR.media[mid]=v; lrPaintChat();
+  } catch(e){ showToast('Could not load it. Check your connection.','error'); }
+}
+async function lrSendMedia(kind, dataUrl){
+  if (!LR.db || !LR.code) return;
+  if (Date.now()-LR.lastMsg < 1200){ showToast('Slow down a little.','info'); return; }
+  if (typeof dataUrl!=='string' || dataUrl.length>380000){ showToast('That file is too big.','error'); return; }
+  LR.lastMsg=Date.now();
+  try {
+    const ref=LR.db.ref('rooms/'+LR.code+'/media').push();
+    await ref.set({ uid:LR.uid, k:kind, d:dataUrl, t:firebase.database.ServerValue.TIMESTAMP });
+    LR.media[ref.key]=dataUrl;
+    await LR.db.ref('rooms/'+LR.code+'/chat').push({ uid:LR.uid, nick:LR.nick, text: kind==='img'?'📷 Photo':'🎤 Voice note', k:kind, mid:ref.key, t:firebase.database.ServerValue.TIMESTAMP });
+  } catch(e){ showToast('Could not send. The room may not allow files yet.','error'); }
+}
+function lrPickPhoto(inp){
+  const file=inp && inp.files && inp.files[0]; if(inp) inp.value='';
+  if (!file) return;
+  if (!/^image\//.test(file.type)){ showToast('Pick a photo.','error'); return; }
+  const url=URL.createObjectURL(file); const img=new Image();
+  img.onload=()=>{
+    try {
+      const max=960; let w=img.naturalWidth,h=img.naturalHeight; const sc=Math.min(1,max/Math.max(w,h));
+      w=Math.max(1,Math.round(w*sc)); h=Math.max(1,Math.round(h*sc));
+      const c=document.createElement('canvas'); c.width=w; c.height=h; c.getContext('2d').drawImage(img,0,0,w,h);
+      URL.revokeObjectURL(url);
+      let q=.7, d=c.toDataURL('image/jpeg',q);
+      while (d.length>160000 && q>.3){ q-=.1; d=c.toDataURL('image/jpeg',q); }
+      lrSendMedia('img', d);
+    } catch(e){ showToast('Could not read that photo.','error'); }
+  };
+  img.onerror=()=>{ URL.revokeObjectURL(url); showToast('Could not open that photo.','error'); };
+  img.src=url;
+}
+function lrRecUI(){
+  const bar=document.getElementById('lr-rec'), mic=document.getElementById('lr-mic'), t=document.getElementById('lr-rec-t');
+  if (!bar||!mic) return;
+  if (LR.rec){
+    const s=Math.floor((Date.now()-LR.rec.t0)/1000);
+    bar.style.display='flex'; mic.textContent='⏹';
+    if (t) t.textContent='● Recording '+Math.floor(s/60)+':'+String(s%60).padStart(2,'0')+' (tap ⏹ to send)';
+  } else { bar.style.display='none'; mic.textContent='🎤'; }
+}
+async function lrMic(){
+  if (LR.rec){ lrStopRec(true); return; }
+  if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia || !window.MediaRecorder){ showToast('Voice notes are not supported on this browser.','error'); return; }
+  try {
+    const stream=await navigator.mediaDevices.getUserMedia({audio:true});
+    const types=['audio/webm;codecs=opus','audio/mp4','audio/webm','audio/ogg;codecs=opus'];
+    const mt=types.find(t=>MediaRecorder.isTypeSupported && MediaRecorder.isTypeSupported(t))||'';
+    const mr=new MediaRecorder(stream, mt?{mimeType:mt,audioBitsPerSecond:24000}:{audioBitsPerSecond:24000});
+    const chunks=[]; const rec={mr,stream,chunks,t0:Date.now(),send:true,timer:null};
+    mr.ondataavailable=e=>{ if(e.data && e.data.size) chunks.push(e.data); };
+    mr.onstop=()=>{
+      try { stream.getTracks().forEach(t=>t.stop()); } catch(e){}
+      clearInterval(rec.timer); LR.rec=null; lrRecUI();
+      if (!rec.send) return;
+      const blob=new Blob(chunks,{type:mr.mimeType||mt||'audio/webm'});
+      if (blob.size<800) return;
+      const fr=new FileReader(); fr.onload=()=>lrSendMedia('aud', String(fr.result)); fr.readAsDataURL(blob);
+    };
+    rec.timer=setInterval(()=>{ lrRecUI(); if (Date.now()-rec.t0>=30000) lrStopRec(true); },250);
+    LR.rec=rec; mr.start(); lrRecUI();
+  } catch(e){ showToast('Microphone not available. Allow microphone access and try again.','error'); }
+}
+function lrStopRec(send){
+  const r=LR.rec; if(!r) return; r.send=!!send;
+  try { r.mr.stop(); } catch(e){ clearInterval(r.timer); LR.rec=null; lrRecUI(); }
 }
 async function lrSend(){
   const inp=document.getElementById('lr-input'); if(!inp) return;
@@ -12396,6 +12508,7 @@ async function lrEndQuiz(){
   } catch(e){}
 }
 function lrTick(){
+  if (LR.chatDirty && LR.tab==='chat' && !lrAudioPlaying()) { LR.chatDirty=false; lrPaintChat(); }
   if (LR.tab==='quiz') lrPaintQuiz();
   const q=LR.quiz; if(!LR.host || !q) return;
   if(q.status==='done'){ const m=lrMeta(q); if(m.mark==='end' && LR.tallyKey!==String(m.start)){ LR.tallyKey=String(m.start); lrTally(q); } return; }
