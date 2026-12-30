@@ -259,7 +259,7 @@ header{padding-top:env(safe-area-inset-top)}nav.fixed.bottom-0{padding-bottom:en
       </div>
 
       <nav class="flex-1 p-3 space-y-1 text-sm" id="sidebar-nav">
-            <button onclick="navigate('dashboard')" class="w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-left transition-colors min-h-[42px] bg-violet-600/30 text-white font-semibold border border-violet-500/40" style="">
+            <button onclick="navigate('dashboard')" class="w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-left transition-colors min-h-[42px] hover:bg-white/5" style="color: var(--text-secondary);">
               <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path></svg>
               <span class="truncate">Dashboard</span>
             </button>
@@ -269,7 +269,7 @@ header{padding-top:env(safe-area-inset-top)}nav.fixed.bottom-0{padding-bottom:en
               <span class="truncate">Examinations &amp; Syllabus</span>
             </button>
           
-            <button onclick="navigate('practice-setup')" class="w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-left transition-colors min-h-[42px] hover:bg-white/5" style="color: var(--text-secondary);">
+            <button onclick="navigate('practice-setup')" class="w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-left transition-colors min-h-[42px] bg-violet-600/30 text-white font-semibold border border-violet-500/40" style="">
               <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"></path></svg>
               <span class="truncate">Practice &amp; Mock Exams</span>
             </button>
@@ -351,7 +351,7 @@ header{padding-top:env(safe-area-inset-top)}nav.fixed.bottom-0{padding-bottom:en
               <img class="nyx-logo" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAAy80lEQVR42q29aaxl13Xn91t7n3OnN1e9motUkTRFkeJgkZREyZIsdRzJcttS22l3EDU6aTgIupMP8ZcgQTqTgaARIIgTIDG6kxiNTuAgQAa0O3arZVuy1RI1WNRgkiIpiiKLpDhUFavqze9O5+y18mHvM9z73qsqUizhqVhvuO/cvfZe67/+67/WFub+iGQIbv7TmBkiMvPv+P0CYNXXqs8f9jPt//5Z/7R+De/iyx54z/PP3v4cIIesxQ3X7cB638gAInLgIVr/turF5V1fAbnlhTnyFY58phv/rKoe+Z4OM0jr8+9oEbKbvYF5I7Tfwbu38BI/rHpDMvMlYfbNWmvnH2kLO8IgUh7+jRL/zzk3c8Lexlu0W9o9NzOAIOmNWb34yQB22KJXO+adL7yBecBhpoe6GptbTal+zObOjBxcDkvmax3clmUNkXkLukO+98Ybbu7z1j4Rh3mJmZM0/2JOckQ8YG3/ZTfzh2/PCH72501mHqVacEmLpBIOeVipDdEslc2tv+DUzxiwWfDqb517frlld3ULMUQOM1R73bKbvIDdMIC8051fbRCrVlDmvmy4FIdmvKtzzXdUrkjmn0fSPq6MJBBap8jmFlre3UWfW59D3VLbrR9yAjLMHM6J3Szo3TjQ2cyxhjy6mEPilWLNpwScK0E8WDJC9XsMHIagtXM2BJMGtYnazK+WFFuqN62qsydi/rmlRMSlr4TDY9W7gCyqNc1utEdvAYbd/HdWm9yk3n2NE1CcuPjaaXc7AaneuCiiHtEWKkObg2MgJjNBGpF0pgQjulCljmN47+v/1npDzD5z7XrrDWbvikc6zHrZjaDezTDsUb/HTBBx8Y3W7kZb36EgDhGP8y664epIGnH3A6YuvhaaXsMSWHLJc8Sld9Y8s1bvNO14V0WcdhCsbeXi6avRlYG5CELS44qTFJjtZ8o5jtq42c0A3LwBbmYQM3DOzxqwFYucOFSSP5e41z2zUFM0BVDz4D3qAuI91V732jyHEi1gZtEYaojFhXPmcMGwUtuPEM0noJYOJuBEUE1v3yrXqEjcK/GnxH7WY3DgFMyvps1nwrd6AhRtndgM1NW/zwTMxS96cTi03s0HH0PInCA4nHPRHyc3VZ0oMZlZhsqnO5H6ZaO7MpQSM8UMyhDAkmtC08F0KZIkr2bUcFjT52vfLyV4a/vQG0aEdoZ8WAZ9UxT0dtxPhXWDBkRt1i8D4hzO0u48BKt75xEXX8PjZhIwUdKiHf7G6+/jYGZmCOI8AuTeoyqYBVQLTHUGBcncJp1PEayKO8i7hpgO4K8WCnpb/k28b5IydfVOcwiSeVTAacRD7Z0hzpFleUIe8ZHyYGk3RrRTuY96Q9hRsFEOOZnRt7v0s8Gk8nGoFgRVVLV+XSe0grTVsUEQLLmgOrGy8h3FguSa5V0xgFkKZtZOjhpkEtFE+tvAmWGSIc6RJ79uKaOq1jcLrYDZDiGHgRFrgJbMZGZ2qIlUXG2W6rmClgQrCaHEm5s5C/WiqaIVnrBkUCnnvlPeTkCWtguyd36EPKaOagObaUIyCUGkIytpgZ0X1Oe1QSQhIMFw3gClcFnt0zEXg3H14LMxnfkcuvbtVEE6YNI4DZ/8uyGIptf3hs+UKYZTJQRJ0MDq+BARl0WQUW28Cmaj6cPfEpGYToABkr0blLBIPKQRicTT05Bf1QI7fJbhJIb4CuaZkwQjq93r6ixYdDb3iEFY5qCgojMJU+SVaMFGsYPw0aV8waQyhqfn+6gDcUooKocvM+jJkhGkJg2tlbjJLcXK9t/ZzxxBNGEK04hanCCzFAjOZeQ+j1mWQR6iX9eGM4hnJLj4NttpurRxe0RHYq7lotpZMQnBCZoipphnBjO5Jo4YShDFWUz2DEO8kIkieUlZ6gEyrd4MWDS2xVPLLULU+Xwg+9lDeYKALkJF1/ii+G/vyHyOqaSFFXx6M4UYOvNwLp4UsTZXWkPY6iRhglqIAdpcvY+kSSJq2shZQKxNvTWIx1p0lMODQRksZehCr9djOp3WQbqCt957QghUrlytsevbXTyZN0BkQ90NjlCGqdTowETACT4lq14cQeLXOt6TueQSJItJjTX4rqK+g7oZxJ3N/H5LO9QzdQVDP6LvM5bLAQUZ5sCsoBQlCwqWJW5JDs0+C4oZN+Rqo2lDf6efC84wMcpigoYJInl9ZEMIkeYwTREOcGVK1sp0kg/u7zbN395kt2wA8NTwGUF95EwyZQb1eJ+Ru5S9quHwlA6CiyinhdxRc3X2XKGaGtmYw/CYKD3pc6F/F+flHvp+nf1ik+1wjV0t2AtjCqfsy0+Y2k7DO7XjBxBi1G+RdGAWEGcNy2o2m+J5Y1pOCEEj6GjTKsnVqRm4MHMK267yKANkbz/oWpMpV77RuTppMZRMcjJynDbkcOkSZjJq32kxfyZTwWsWKQdAFUwCJj6GDV+wkp3gUwuf5wL3sTHd4rX9l9jO9hlaRiiFnncUnTcpinHNfrYXvqp0OW3INhMIVVC1ZBhpFteHmFmXYmSdHkwLNASc86iGVpZbBWVf81yOW2OQb/kEGC4iF5FIjqhFIs1V2WpAEHyWk/ksspTmalYSiacgQr8S6GLqyUWZdLsU9hbrepJ9SiZ+zGC6grMx067jjF3g84N/m6k3Xtp7lZ38OmUwdvIRk6nQFxjyIlvhNQqLtQRr8QUzrK4ZrQ2ekFBAXaj5JARUFB/iKVFRzMWgPSknYCESSfhoRA0x2Use3cTSstSU7QwNLyJ1XHG3uusTg5b4d2raQKzx6z7zOMkqMjs+XIJ7LsSTqSa4FIzNC+ILJuVV7uw8wPG1h1AvLEyXYmzJjfP5e/nk4t+kKDr81fi7bGXbFJMeIxlB0WHRn2UqW+yUl6LnlQ4iMZhXH1VhRkTQFLMsPb+z+F1ikgCNpLcqqDMsUa0S4t953sF7H9N6iQYT71tROG48ayV08/WRW66INYVvaziSxOc48TM+LXMdvMtT8FHcDCqOiZppQjm6iHWKyAH503x0+SHuz+/jnw//b4JOUSdIz7hdPsijg19iut/h+fIZhp2AjDuM82sMXYfjss7YnuZa+SKaTYEcUUFa4E4t1P4+nvDQQkEKPiZdEoRMUpJUBtQ13FNF7LkQQUOWdRmrUbPtdb7Q0BbJr93UrbtbBfziIjtJVaho8TMRgvpEVsUd4NLvj66oyizThwjqoK/rvK/3G3zhgd/hlfIlNrdfZMAA1+lxG3dz3+KvsDXO+aG8wPXeECYDdrIhpSyxHM6woz/mSngGo0A0x4cOYonclsikulR3qP49Wy4TzEMhJZ3OgA59HEJGhtMEIFqJk8eRBYdpdLUz/tzemTzn6IIMmjBKIrFUE11Q1/tr/ibzHo9Ha3eUEniDqj5Vpe7OOaZSkmvGsfwOHu39EoPpHi8XL5HpaRbcIif057hr8ChbhfK6vEDhA0GFzc4Ohe9zungPo/LLbOXPMQln6LIXs1JzKIpJfC6rivDSKtuHLiYhUhaZowxj7l1+BNyI5zd+TI6L7pT0Wtr8vNUknOGdixBYtV4lca52VRaJp5saxd3I+TfuJ7oO5wURw4kiFg2Sex9rKyp4EzyGOaHMPKUIgQgjnblEWRQUuXDKneHu/l188sQ9XLryFNONqyz1SpYHpzhx7EG23ApX9U1KE4IOKWSLvDzPWb2dHb7GW/YmoVyhw7CWksQECjzRt/t27Esn19PD+ZyO7yBT4cHsMR5cuI9r0+v0FhYwFwk7EY8nj27TYqwzAfVxUzk1fBarZ/EdKlgSddXxIMUC68QaySH0vTuSLHJZKgd6MH9A12JoCnY5pnkDS52L5gqCV483h7cMJxkiionnWHaKs/37+FjnIS5McgYdR2ewQj+c5fbuz9Pzd7OvI6Z5SSkDlJzO5Dyr2YAN+RJX9BVMlnFkiBiCx7kM57IoqRGPED+ceZw6nDpEHU4KMozpsOT9C/dx+th7+BfX/ndsuMRaOI65GOOqjedqcYCbQTERUeXkvldXoKV1QmSeaJZbPQFSWYdUvHD1t7n0+aqG7n2GiQfLZ8nYIBAcjmgAFZj4KQB9Xea0neNC7wM81vsQy5vGI+//ec6ePEcZJhTjbWxyhV5vBWGAdwZhjYUFxxX+gs3xJp2Q4WQIEmpRV414rOKKKl6p+hC8OQRPMRYeuutDHDt/jm9e+hKd6XtxOuHq9E0kSHJhUlPtSLWTZa54n4NkeJ/XfFRbGnMrf9zB9Y8PrmV82JQ/Yk7i0bQc0RyzDIcjU8NriNBNohDKi+BdABcILhAdUYb5nCV/nFPuTm6f3s7pcIK8J9yZneH0YAFKZaN4len0IpnusZit03HLrCyV7Ey/z2i0g6OHOJ+SnSztvRKjBAmIa38o3gmODC99QnBMrODD936U285e4GvP/ynSia+x49/AO0W8q3e4x/ApKPvgI7EnGWj6rJb4UJJhsaLXZk4TN2ZVdp3yhqrEV33e3Rz/kBDELCLKsixlkzLLNs7ZNyKQWGD35PTzRdbzUxyXVZZtwGq2wOjHW7z31D2EpS7XJte57t9koFdZ0wnLvYxJcZlJGOHzQcTw9S6r8L1rUcJu9sMiBA46pj/wfOChR+l0B/zZ1/+ETn4B0Zwz/h6WivuZVIWklkqu+k01xd5S8UnK5KSqXc8t/js6ARXfPcOGzIiprH6gukZa07WV+AlUs+Q7pSpM0qXHAoss2XHWO8dYMk+nNPIrC/y7n/gtzp49ze50nyvTS2yPXqZjbyHDK+SqLHSWcbKAuD5oN1GZmtxrFl3RIR8iGSFMyXPHox/4CGHU4evf/TZ5bxncDp1yna7rE/KXMVYxK9NuneWRYryL5BszG8Bj5lMl0Q6u5U3I5uxm6onasnWR3HDO10SqSMVqGmglK/SYa3xyPM6OnA5dG9Bx3ch6egg6pSsr5C/s89h7HuCNly9jI+XV7luY9TjePUE2XsOpI7AHNqF0OWiJSJl2rEerdF9qTQnOe6bFlG6/w8MPfYSt6xk/euoFur0BIwrcqKTv7+Vl+wH7VtB3U4L4KCoQF0m6ijiTZjNW6y+palZVv53L0ERLJF3HO0nE0rFtVTvNJ0VDyg288+l7PCZCSLy+isSgLBUFENXHzhEL2tJFXIfClUzNEQQIGdlyQfH9MZ9/7JdZ6uWUpgyLLa7uXaLUMesL6yz5Eyz5AQvSJ5Mu4ruY5CA5kOPw8VTigYws71CUJQvLS3z4A7/Ixusdnv3Rs3Q6fZCcEEb0uxco/Tb9BcPLYuRw6DZZvnexZuFigacK9JoolYqqEIsaJO9iPb2iy8TNisEijS+NGOmWMmEXeZEI99Lub3Es7UpUDFK+LSBJfEmErZaogalB2VtgqErmjcGOJ5NVHt65l8c++UFEOngHe+UGr41eYcI25/trrLuTDNxxetbD00esg6ifKQc6i0bem05YPbHMxz/8S1x/7SwvvfQaWWYUzjPSPbr+Drx4+oO30NEI89sU0plJPg1QJ3UBH9VI9FlF5B3UmPokNGjqHXJDMYq7oVpFopKNFkfe7h2Y+QgOZ4IEDmiCDInoQQImE8Zhj6thlw0/psxLZOwpw5Ti+xP+rUd/nRVboCuLFGZcn17ijZ2LlDrkxMIaq/kaC36BngzIrJd4n6ZxI5cxQXdYX1/mVz/2m2y92OfiS8/hFq5CscpEt8g6JbkIfREoc/ZKRXURHzppsaXWhrpU5RNxUVRmRu7cgbVo6Pmqdn1E25LMJmIe+J35ilfD91cRXsBCfACXxyjfln8Doj6eC/MHuKIKWXRcl0VbYVEGdP0qx/wia9kSrnD0tKRYUpZXl9hdHPLyC6+j3ZyyLBkXYwqXsTYYsOgypsFRUMZivJUoioqR+YxiGji2vsJnHv0trjyd85MXn6LsXCaUS5RcwllgID9Hxh596bEXNpjINhmKN0FFa5rFkuqhYjPEmqSqoShaoClB2BgH2qoJ5jzCTamIpmToDLylPS0J2qngRaP+wIgQU5O6QUKSHkZXFxwEb5iUoCVTnbIpU3R0lRfyIRuFkqOUHU/vzRGD64v8+sc/zvn8DANZwkmPQhzXR1d4cedlSldyqrPMklukTw8nAzwlC+TsDAuOnTvPbzzy99j/3hleePkl9rrXKUKB6i6FFixlF+haRqe3gnaGDHUrujO6dR4jCDjw5vHBJT1R1JdG4ZngzSN0EPIaaLhgoK3OosNEuXPy/BucgFkXgyjORR8vSFKatbB2m3hqM6YiSWgieOnQ1UVy5+jQpcMKx/NVTmR96His00V+aiwu9Zm+b8BrT2wwHVwnhIKJFWCOXZvg+sJCIYysYNfvIXmX/d19TpzP+fc/8R9x9ZsP8uLGn7PTfZLxZMqeDRjZVU7ntyH9u8izFzjPbbxS/BjxqYIojV7IkuB3RgdPDLYziyuzX2+gp6ay5SH+X2xGInOkAawKKFJXf/E+TwZwSSAuNRXgcTU1XbOGLn64ZFCH4K1HJjnmM1yZoeJZHqxw3HIy8fT2HZ4Op997jq23xry1c52SCSVTAhCcUNqUhYUl9nWEFQXXhyOW71T+k0f+IVvfeogfbX2R6/lzbBeBqe5T2mvctvQox7IP09Ef8Z7OR7nkfsx+eQlvS6gUteQQcwmxtUuGVvM7rmUAlTYktRq9KyEV692MYeSQvrQjDVBRx7UBHBF+pq/VvEtrca2l2a/NHDsu0onxOM3JbEDphV7wFAjbmaMX+mRdT7E0orw0ZWHSYfn9S1x5rWRjukspEwJTHAE3zbmkW7heYGO8x/vvXOK/fOD3uPy9kzy99y2uy8tcDxtM9DqTMOUDCx/nXO8X2Ml/yGO9X2BnepG/Ct9muTyOyjQW1EWTVqjSjkqtT7K5Xe6q6lpdCmiKL9XpaXKGeSRkM9n20QZIkvCZCO98rOtSCWar4kvzfcEnIGdJzOqS1Z3DWxcxQyQns1jgEGI+sF06vOsjMqXT73D9aok/fpxjK2Nee2uTHTdCwx77fo/MD+gWa2yPLnHvA+f5Lx7+b7n01SWe3X6BzfwiO8M32cy2yfYDj618ijPHH2N7dIXPdB7kqfLrfKd8nNXJAoV4QkrmKvhZqbCdNWJcMMRZEpNZAy8tegrxBs5aQjI90H3TCLpSBS699g0MIHMGiByHSyeAhG6qwnutQnB1BIlGSlp/bxleYtEmdtAoolHcFICN3h6Xx7tkukpgxFpnlVevbbFw+3HOL67wk2uX2LchBSVhskW22OfOs3fzD+77bTa+vMSTk9d5q3ORvfGrbOVvYqPApxd/hQdWPsK1az1+88xdfHH8z3h8/OfkoUuvGDDujJrOG+Z3eypZtgrr1pIoVtJEw5r6cM3axF60wwzQ5AdHGSCWMw4YQHylemsRYMT2Iu9cJZOeMQAuqiaceDKyKGEUMAJIgYlizihlQqEFwTm2R2O65QqTbMyJNeP5LePEmROwt88ro8tkhbJbvMmZu7r8p/f/Dnt/doanip9yyb/B1vRFtrKr6HiBv7XwGR4+9lG2rysfeCDn9/V/4InLP2BtfILcYOzBZNLEsna7avLThs5U/yqHXx+MqsWpZQDFkmhEDzSRt8VYlYj4EANk0QgtAzgDkgGq+FDje02GMWYNkJBQlCsSK2LERgmcRiNYfANKgS8ECYF9t83rTtkoDD821k/3+MneKxxfPsNwe5cXxj/mnk/cz3//nt/l+p+e5rvuGrv+Mq/L0+yxy+pwgb+++os8vPpxRhvG2oeH/MGV/4knXnqJE2GJYT5i0tnHxJEX+YFdP0uj2awBqtzIZqXB0edXDsyargS1Iwwgdan0EAPkqcLUlMy8JUQjscgilULZXFWsbNpJXV3VST8fd5cKiHXwSWcjOJx6ggaCGVM3YWpDJjqkyHbRcsrrk8uYdjm+sMTrk00M4b4HlvgHa/8ZT31lhReLLcZc56Xs24x0zNLoGP/66od4TD7IaG/E4icD/+PF/4ZnXn2WNRkwdiViHh8aAVW1axvkkxZPrFV/SUxAKtSIWmM201gbbhmgOjlmB2dKNH0TdqMT4Bpeu2pqy5LyGddmOmJXSWu4RywQU2PmqjEPMsSyKJ+Rhmk3MUopKCgpKZhagZYbTGwP9A4u7T+DldBfmHLbuQ6fky/wo69OuTI1Li1d5PnsK+zZhP70GJ9e/BAP5O/lLRtw4jdH/KPHf5+nfvpT+l1Hd9xhkm9j5JiUTddNvWBpcavuGGknpAnbx1plXIFK1GWx7ScKsyzBUE3UUdOoWHfhwK0ZQGTOAF5agidaQbhFuybcL0gt3Krih+ARzdK3JG49Aoma5i61pLAxEyvZKbfJs4J+dpyXt3/M+1cv8IHiEb715CWu+5K3es/wnexfkY9LVsfv5bHlR3jf4A72fMnJD+/yx//qaa5vKuflHFfCJYIUKFnK0EOD4qrFdS2DiNVuqREmaI2KXEtnpGjUPEXtYCI6qxao2Sa9mdE9SeFzU2GW1eGpqTPVeNlq7QdVx5M12Qj4lKxYKlRLqMJPLTOvulcq/BwombgJmiu2/x0ci3zijo9we/Ewf/WjDViacKl4hj+3J1keDeiVF7hr9YNckGMEKVh/YJ+3Xi/53Ohe/sVgyq7AdG+bp+UJepM+UxnHfMQ0SRBT00fqF7AjxGmqNtsPVUPK6ucqA8UNqOgNegNiF76hh9WEZ2nWKuOrKnGuatFp1DBzTUKtz6Sf09T/KU7r3t6qZOHVpUY8jb0uoixMOyzsrjHsCvcvr3Oeh/mL15+iGMAPp8/w5fB1OuWEwfQCZwa/wJnxMgt5h9EHX+Vr33+Os1e6LHyow68cu4cl8Zxbfpj7i/tZYEDP9+loTmZZItkS6rODjSWHU8gyqxSslzDMv/ubFOejJP4WlXFHsNmHjXWxg3W19iiCwyVIDWb24tjvGdoz/saxX+O4PMITL/wld+TH+Lb/l3x58kc4UxaKC5xa/Bgn9TbOLizwxi9+md//wT/iqcuv86pThk93WLzb+I21OyjyjOX+Qxxz51mVNVb9GgMGdLSLL3NEfd2u9G78qVHVDYcZxZLpoTGAFq/TBFfw4hMzmhQSVQxwPvnOmHz5Vhmz6m5x1S4DqPoGklNzIqgYjoxggb6Dzx7/O6zs3sZPNp/jtlNn+N7kcb45/DILbokFfR9r3c9xr57n/ceHvPbgl/gn3/4nbLw8ZnHNoXo7dy4fQ/b7nLinywk35eI+aFCyEBDr1RtXNcTTJ0Wt729quYk4q3VQtFBQheYrGKqpAyt270RCzh0pyhWOCMKkipargmmFZFyViDUK6SoYVUUbpAnCVQ3V1RrBqLoUy2sUJEmJGbIJ3WKZ4Cb0sozPdv8u3W3hGXuWUysP8oPNv+Cb0z9lVe4h88dZy3+Ze+UeHjlRsnH71/m/vv9HXH39Ov1lYVoGMvWMO8vcXZ4jUHLhjlW6x0dcuTpBxg66Q2CJjnrElRhGkCJhd5cWVakmT5iVtZSk3cBtOEw0ySArNFRlwjYzpUXqnl7FXIjisUNPgGT1rpzngirRazUFxVUwtBFiUuHMCsW5qtE6IahYsKm+Iyr5O8Gz19mhn63za+7vsjm+ynOd57mz/yDf3PsiPyyf5lhnjWPFSbL8s9ytH+VTJ4a8fNeX+P2n/jFh53b6ixn7kw0ci5RhnxAc/d4Jzk0W6WUdzp7oMeoXbFw1BpNlBm4XcQEjR62ktIJgIS15mDNASAZgzgCSFj6k7N41xZyWW60MYBXp5yzFniMqYs41yuA2F+S9T4ihgqguNWW7uhO9mSfW9BBU5aSqZcesOQGZeSauT68L/2b2d/jJ9Ce8lj/LKf9R/mL6R+yPn2XZjjGwU7jsYe6Uz/DpM3s8Ofif+cPnvsH6/s8z6b2CFis455mGTXAjdv0ek3GXhYUlzlmXE50Vzt7Wg+PG1WvCMX+MicuQMmalUysIOiW45JLq1teEcFTrjVe1vaop4gyt8oq6JBmSaNcdaEmqGipiD4HdmI6eac/EkltyDc5PBnA0nfER18/WPRsDVMlbko7jUa942+eTS7/Ja+M3eEV+TNfdzo8m/5ywv0/ITrPglxD3Ac7KX+PXzq/xxNL/yhd//DXWpksMFk9y2+oq43KbQjylHxPKMaUECrfPxn7OydtWWMlg4Y0Fbj+zhr9til46xdpyh93JNlI6pjJhaiWFG6UOTG2F1Ci8rYpMklTfaumkiNaZdQUqqoKMMasxahvgaDra3OyYARwiJU46UezktFUjjb/EJ8yjjqaRo9WhHtt2UmFbHSYxs0annF+8h/39DV7Vl+nISS6NnqGY5Ejuyd0y4k9xzj7Fp2+7ixeX/oAvX/xDsvEKZGv0vGPNn+X08hqb4zcorINpwGyfCXH409VLyoOfusCJ7QGTS0NuX19humb4oaLLnuJaYJRvMCFjyhZTP4oK8OSO6gpXrQWL/wsW6oRKaCZ7qSlBQ6OuaIkaTFLXzQ0N0JL9NTVMTWrklCXXEj3XBFuJuheXMmmRpkhT9cBXFHY1CWDRHWOp59kcTwjTk2yGF5iUY8xnZPkAJ2c4Ix/ml0/cz8X+P+WPX/tDdNxDOomzcV0y67LIIoudDtfLK5TeUxZxJwa2KUrjjdGQhz56nP4rA2wjcGFtiW6nSzbI2BoHtsIWMi3Yd1tM3TDOtFCrT4OZHWipM1PESZ0jVeNugpb11IAqja3aWavOFZdo/IMGcFla6HZ3SNKHujjrIdIVWhduzJqpZL4Kyon/qIwgVW3Yqp7ggNecE4u3MZ1MGE9PsuteZaS7dLJVOv118rDEWvEAnzz5MX6k/xv/cuePWd1bY9IZokmEXYrFKSzmWVs4Rd6FneE+6j1l8RYloPk2L71a8vC/8R7Oby+SXe7jijFrW8ssneuxsV2wuT/Bih122GLMPoimaSlat6VWKsHap7tEKaTvCRWPpEXNllUcUDU+LboNrTt5jjgB/sBcgzgRpYzcv/pUaZQUaGK27FNeIPVpaP3Sujhf6UVLlvvHWGCVrf0l9vM3GU/28dKnk69RlDnreo6Pn36U1/2X+MH1r7A2XmKvuxenqUhSXpglBNKhlJyz3fcQyn02w+uRk1dD1dFz8OylbT711++h/4xjPMhwb3VYWM6YbsKVvcA2V9niKnu6G/OClvhKxGbYzfjeGr2KYriqg54wM8eoYkElVQftRgZwaYCqOEVEozy7kqPgozTcJyoiTd3wAqIRvuLSw4if0QVF5BQphxJYMOE9y/eytaMEm7JXXsHcAsv9Zcpyj74c5yPHPsjrPMFfbX4dEU+QOPvBWSd2N1rsSi+q4ocahXU4tXKabBLYLjcoXUkoMoK7ytbGiAc/difnttbpDSEruwwHE5azZd7c7vCGPc92uclQxwSZAkVrRlC1+31s15JpajixOBkgzksjhGg4r4LTCFFjwUZRLSO8tyyl3UdQEfNirsplxBcpsEOIJmn5ybbvmxnmndhBb31Wl9YZjktKW2KLbRzGsfwUW1yl21nis71f4mX3BM9sfRUXYmwpK38qISoPKDEZo+wwKjbZne6xMb7K1p5wx8mPcPvSHSDGpLvF2A0Zja7wzx7/U7qfXiJcypCze3QvCYOOcpecRjpdvMtjv8Ehw5gixNQ5iqEh2MoQDhRhbrSuRwqz2ri1quxEPxhiULI4bnKm4CAhMnya9KGHTBmpSCzTgm7nGPujBTTfQbMd+r27GOpFVoYn+cjCv8aznW/y9MZ3cOVi7O1Nb1wJBFcSnMYPUUo3YuKusatX2Zte48r+JS7tlJw7+TFO5vcgJpQGE9vmO089zTeG36dY94TdKR3tk20oq4MpC3oy4bkiYnk72N1eDSWc6cSvSFKdbQqfYU6tOUXtbzmkR0xaepbIjau0O82jSLWUsubNhYPVH9oBqAXBVMFlG+xd7bHk1rlavMlpzrDZeQUflvnw4iO8wV/yzPDrrFiXYXeESmiEIVbTqdFHa3wekzFTrrOrb7JrV7iy/wpvXetz19InuLO7wm7WQboT9q5e5atPfofeXxPctT7TzNMbDpj6MV1xcXIWZSLNdcaHqypqZerIsVrAGGNASr5ajSyauvDbIq16WjNVbeEQrjPOPKDm9s1FMYbTSB9bMApKTKqW/WRLcYjTtHvsUBJQCayVJ3jv4DNcLp9klT6XbZPFYcb71x7gYvdJnt9+kkXtMvWBTqAuG9ZaMAv1h2jAqyDBgw5x0yGTyTZb4SIb+69xKnuIR7p/m3PdDo4BW+NtXrn8Mt37Ooz7BTlRWl4UXUZsMrF9SlfEkQqt/RQRUYgn3ZUxmEpFKgcKK2rxlhDH5sUMIhwxEaga33DA/bimKmBaW7rddK+qSKmIxapWkGrIRfz+EEIDQW12qJ5gjOwUW/o4xjK72XXUv8WnVn6Vq+FFXtp/mlzy6O+tqLF4s+gFxgRjijFFJRAwggQCJcGP2ZdXQZX3L7wP9tYR93k+JR+n310gc6s8+dIT/L/fepxwR4bTCSNT3pqWjMshI9lKXTBuZlCUakCbYQE18qvdTNkstFnDH1H12Ul4e33CkYqWmdExDaoBQsLHXiglwrQYiMt64N/Blh3FTNgePMerehF115jmU3712Be4KN/hlb1nWZusE2QSg6DFWc5x0FD8iP0NeerM9WmUDZgrcZlyvbNNxyu/uPg5zux9mP0JbMkGZwb/AY8OPshKL+Pym5s8+fxfsnjvAhML7PdKXnHX2Jz+lD3dicmUNDSCaoSzkf+SmiEq0wxr0xCHyc4UYpILszzVROZ1QTfsE9bU6eFqd6t1HSsGE2cQysbVqFRuQhuZnjW8uaWRxpl0uHvn4+zZHluDi/xq9ss8p4/zw93v0JcBV5cu162ijf6j8seh5e586gm2WPYkpywnnAyn+fX1f4+zxf1cdVuEMGFhZ4HJ/iK/4f4e967cjYY+/f0CN42UyOVil1cnP+GN8jUmutdqOmyoBZ3hhqwed2VmaFDaQrj42JraaLVuJJ8f0394j1iq/KtGaUqcJh4wLzHIWIZ4BxYHNwUtwXvMBO+qTDtKEc3iOGAnntKXeAILrHO5/zxdm/BJ/Vv8kCd5deNZllih8AWDyVI0pCbNJWGu8Ka4dAtGpcEZTFe53rnKSXecz534dzi79Rkuhesg+3hbpQzC7RPHChM8y0wHY66+Zgx/KFgv8N3tl3hp/DXelDfAJrhqaqMKIWW5llntBtXFk+jEIu5PYwq0Gn9WkXVSJpW1B82SDq5VkLnxtBRNiCj6P4dPqbbhg0UGMBWrnY+VNEuyQ7PQiicRRXkTvJTs6SWG3cBnu1/ghfAt3tx/mUVbZSJjPFki7aTWGZnNlwqllb4I6jK0c5kL7jyfP/bb3L71MD8tthnmUzrjLqpwzvc5717lf8l+l++Ov8Nguk/IPF0VvjJ6na+OvsGL+hxW7uFcVteW4hwgRXw1bzCdBImrHEKUIEoS8rqQeiJS/cPSyE1thNN1RJWbj6uRWUWYxaFFwUgZntaJSVkqLvUDNyA3VDLW6COJ7mfqjZX9Mzzpv8Lr00ushSVggmWaRstYTYVUFLAdiClp2JF4rJjSWznN3+/+16xvPcBL7kWGPeiNlihCh/W8z/v9y/zTld/jz3e+Tj4BHwac2F/hhWs7/OOd73Fx99vs2iszxe4QtJmGKKGefxT7xjQNemVmLI9LC11WYnTzEWje4I6f7PBqvatFV/G/fQxCEiN6EEkNeRGDC4L5AuhgLo8dhVbiKZuypmYEPN4yxu46u3sTBm6RqdPYexCSXM+0znhrIs9aFziYY69T0NUBfgzHBsf4D3v/Fad338tleYOxXyQbllhZsJz1ON/d4A+6v8u3Nr9HZ1KwxR63r5/hvtVH+X+Gz/Ps/hNMeZ4cRyFjSskitDWLpUMMNdJMuFSWVSUEw4dmFLNhqNMWbI3TBWbnaOuMgpojO+WrSVA1xxr3parVqmerZ+R4UCjLMhWjm/RcW7p6c1BaSSimGIGcTqoyVbM9Gz636uTU1hA9S9Nb1AWOj9YIxSZrCyv81tp/zu3XHuH1sM3l/pBxWTKSIbncwcneJl/kv+NPij/DD6cUFCy6RX4t/9voep/H9f9gf/glStlELUe0rOFk6amxfvUuNMHPsghoGfAtYXvN9adN1EySt9mRmqIJsh8xNVEkT53nMjMdpD38br7iVVOz+DgvTnxdsInHMvbvOhyaxsjQorqduJmh3uoOv7PAzMhcxr6N+Ln8Lr6w/B+zvnc/u9M9rvf3YNylHDro38YFf5E/zn+Pb0y+RRaUTtlhp7vBzy99hNOdu/nalT/BGOIsxJ5fCyB7mC2griT4gKuKL2J1saUsStSKSKe3RiqbGepDs2FcVExIqKYnSiTmKkxoRw7t60QuR2ch07wRXItdcs6lSbVRppf5XqS11Wq/GETicFSX4SeWtL5SF6tdGnVTDVuZl3PHDv2Mwoa8p/8R/sbab7Owuc5emDLMd7FRzmQy4NTiKifcDv+f/UO+UT7OoFjBQmDcHbLkVlldPMlPN56l48GFLoQuaqOk1F6k7G4mTB8i02lpyq9zhOmUEEqciyAkszTIMJ3U4IpajmhpSICENKMaQ3yoR1xKMt4RUxN94sKlnmYLcTTx/LV9cW6Eb5QAQhzhknUS9Vp1zMTRMs5l+BBqykMS8rEmZ2xowyStCGQEl+Gt4ISc59PLf5/++OfY0essFEuYrpPZMidWRoz4EV+b/J88Gf6SfJoRsoLCR6i4GFbZtR2WpUs2ydjubKFWpjJtHxhg2VYSGihFNQKBklBOCaqJBo8QtMmI43OXFuprc9Tm6uDpgqB0OU/NnR1tgNr/Zq2xAzJX4ZdavoLFmq/VglVH5jtR0m6GixNCU19ZEedJmMeCT3XkyklVfjPN8sdTSkaZb7LG+7jX/00G5Qlyt8yCLZD1So6XOa68xov593jCvsRWcSUOiQq9JEmKWVKQgDehTDcpSYLIkSAJCCVePAFN1TYfGeAwQbSIrsRcPQ81JGRUSkzGxEkNYbFm2KGLZbM0UXf2fp4bzA21mh2lNbSpdjmqtXJuZqxNau2JmzhOEYm9BmnUPS4KY1vDjdQMUyGT1JvQHooqiqYSaJ8uztaYSIjzIswQ58mcYrLJjl3HDPrlEmqeYW8PHzwuuFqsWug0aZp8TaE3zxKvPNHKhZgRQomFgDNNY9ccoUI9VS+0KSZxJnY10ritH6puf6oMcEtD+5qBo77uIKyV8oloU9Xkx6UmLKzuIY5SDrOSgEO8S3X4pvHBqkm18dadusW/3dBWN/zRZb+zi9kQHzrprWSIjuNwPBbo2yJixtQZpYzpTiN8DFbWm6PaR8GKJCnQVopkNeVQqmIhkoFxx8dmDlPDPISke1INLZbW6s0pRzS/zwOLA5ehzE/ObabM+lYXoaVZy+mqKFe1g7go7JLW5WkauRqy2CvmnJCFvIG5Qt0U0W5fNpVU3JEE2yQChOQqOHB3RRR7x0pWSGM7pe5urzaJurJ1hWKqcqUxmophWkbyzWKpsSp9+mDRLVVbI01QqRY9hNBSzFlrDPINRxjLTQwgM4UarJ1QazOWy6zpDzAfO8HmVHXVPvPe4dN020arpLULq7tHEtlulerOXKI5pNXq057dX/Uo2EEJt6ViuIL6snXLUtxhFeALGtBQzk42l2r4eCqFJievaXCrOBfpa52/n0ojh2Y3nB99IwPIoUfI5lovo393kS9ycYCjWKMt5ZBfZTi8dwk9SZOEVXfIaDU4T5vZ/gghuHZPyMydMVZFvzSEu1EztMSxSYVd1aerCxzEDAsxgbKk9lDT6HrSz8SXj8YOIV3s4DtoCAcGI1bDTUzKA1B+3hbZUUO822W0udtaW5NiqYOxpF3RbuVvB2jXatCcEmJWbSFe5uNy2pPnVLMkYhWkqkMjTbxw2noSV48XaNqAmhMZiyvWmvEj9SDZUgKllUiweiBJTJrijnbWzuojDWihTHXh6HaaB5m7O/MWbjOZZ4isfQJueFWtSWs4ddppLjSBmSwmYlKfxtgd6SWiCzlwY1cM5j6pxUKnGYdmqfltpknFDg1sDUnf0mSKpHlF0YUGphG7a6V+lhZdYDjT5G59PSGlOjGhusey4niSyLiB5cUMCzxfkJpbR5lHQcKtXmcis7MTqoa0yi1EI2ik9JJwsnIMUcNawbSWXlIlwj3vUZukoFv9rLSCm8xdjNC6YbuqREkLSSVtfxwk2NyN1x5V3x74FMzHEZhumpbH10Wq6iYl5m5s5SaI50ZNRgcc/WEn4HD/NV/v9a1z5epbkpoblWJW6BWCb7UvOVe3ezb5h6YrsCxN3J19XDNpegzmrrSq6thVmyimUaxLNWCjmXZVFbmkBS0CZeqGMbB4900V5OsZoDY/1lNmTsAtXP8rVTKWHVEEuKVOqNmGMGlhd6uho9WSlSwuStWVWO3eRGe7NquYhLGxuFHOXlWYXrWJ6c21VmrzlwJVt2P4JJWkcWfN4Ml4Qqr34w3RLKKcavieNVe7W/OuZvsh3kGL3aFVgnQCbniZ82HjeU1b0FXKuIvrSziJJTmZZVMrO/p0s5I1CA5zcTaQmpIddqfjTCRrdTCmTpaj7j/21rirSnyrEjBX3YWWN+Mqq6HfpbYgONFFYS0kxsy9MjdCPbObw27tDpl5eUkbbTSTjcLc7/E0N/ZJc7ez6gGNXkhpfTObKL15i3PcZspF6arKw33u3GWhB563ujMmMpLVLGxc0yNcLX5zErWeDVDFPicNJJ/t/X17N4KJyJEGuOmrHVTCzbujthLM2m1mM237rooBM2m5pVl0VTehzMR/Zzc/4PMorpZGtpTbJvEURNdVlVUbBFP3NljTkl2VJ+t59rd+s6ocdjqyQ3tczW7BCHbLv6/ym5p0lK5Oqq0eEz+zUAm3R95cZujp2RrUIYliU4ObcVc1k5tiBenqXUsyBuccGgxJF1U0WfR8uXa+C9rett+/4RfqmXGtYysit3y2mgWVQ09EfMFyxgtZ4pmqzV511JMmsrQNNLO7D7mlXepbUpMUUpltFapvQ/WIN4JEtpNUu3DangEd5sbS65F9v0e4mJumY9nbiNxvw8HZ7G6ppihaG8K27viqv2d26GnkgkLrbq9Z8a/zMgcLkyc3qyoimPq6llEtZMxiFStDDRaa4RtF01hYq3+bvrejbuh7O7v+VlBQLcmbv/3zlgwh1soEmytQmp2bzfJDNodoqhOSsletru5rsY1NE/msASSNWa5VedqZ6VbExUSxbi6fYzChbNU5Zhk2Mzn03R+W4b4jTHo4HX0kJWG3dhIOJm5V7NfWBKlDWJHW75uVCs7ZbTZ/cK2ThNTg7HCsYq3wIrWc0I66pNu4IbXMO/hzC/eIyVH+7tBHm52L0/5Zm6Fq2/K8g5rJ+UaGOe7f5FAzVzlHu5QvhEOc10EDHOlt7Wd3Mzf68/8DGWYIf0M5W5MAAAAASUVORK5CYII=" alt="NYXORA" width="36" height="36">
             </button>
             <div class="min-w-0">
-              <h2 id="top-bar-title" class="font-bold text-base sm:text-lg truncate">Dashboard</h2>
+              <h2 id="top-bar-title" class="font-bold text-base sm:text-lg truncate">Practice &amp; Mock Exams</h2>
               <p class="text-[11px] hidden sm:block truncate" style="color: var(--text-muted);">Nigerian Secondary School Exam Assistant</p>
             </div>
           </div>
@@ -375,197 +375,118 @@ header{padding-top:env(safe-area-inset-top)}nav.fixed.bottom-0{padding-bottom:en
 
       <!-- Main Dynamic View Container -->
       <main id="app-content" class="flex-1 max-w-6xl w-full mx-auto px-4 py-5 mobile-safe-pb">
-        <div class="space-y-6">
-          <!-- Hero Welcome Banner -->
-          <section class="ella-card p-6 sm:p-8 relative overflow-hidden" style="background: linear-gradient(135deg, rgba(124,58,237,0.22) 0%, #121020 55%, #0b0915 100%);">
-            <div class="max-w-2xl space-y-3">
-              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold ella-badge">
-                WAEC · NECO · JAMB/UTME
-              </span>
-              <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight leading-tight">
-                I am NYXORA. What do you want to study?
-              </h1>
-              <p class="text-sm sm:text-base" style="color: var(--text-secondary);">
-                Your personal offline-first examination assistant with practice questions, timed mocks, theory marking schemes, and AI tutoring.
-              </p>
-              <div class="flex flex-wrap gap-2.5 pt-2">
-                <button onclick="navigate('practice-setup')" class="ella-btn-primary px-5 py-3 text-sm min-h-[44px]">
-                  Start Practice Quiz
-                </button>
-                <button onclick="navigate('ai-tutor')" class="ella-btn-ghost px-5 py-3 text-sm min-h-[44px]">
-                  Ask NYXORA
-                </button>
+        <div class="max-w-2xl mx-auto space-y-5">
+          <div class="ella-card p-6 space-y-4">
+            <h2 class="text-xl font-bold">Configure Objective Session</h2>
+            <p class="text-sm" style="color: var(--text-secondary);">Choose Practice Mode (instant feedback &amp; explanations) or Timed Mock Examination Mode (auto-submit timer &amp; full review).</p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+              <div>
+                <label class="block text-xs font-semibold mb-1.5" style="color: var(--text-muted);">Examination</label>
+                <select id="q-exam" class="ella-input w-full p-3 text-sm min-h-[44px]">
+                  <option value="ALL">All Exams (WAEC, NECO &amp; JAMB)</option>
+                  <option value="WAEC">WAEC</option>
+                  <option value="NECO">NECO</option>
+                  <option value="JAMB">JAMB</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-xs font-semibold mb-1.5" style="color: var(--text-muted);">Session Mode</label>
+                <select id="q-mode" class="ella-input w-full p-3 text-sm min-h-[44px]">
+                  <option value="Practice">Practice Mode (Instant Feedback)</option>
+                  <option value="Mock Exam">Full Mock Examination (Timed)</option>
+                  <option value="Mixed">Mixed-Topic Practice</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-xs font-semibold mb-1.5" style="color: var(--text-muted);">Subject</label>
+                <select id="q-subject" class="ella-input w-full p-3 text-sm min-h-[44px]">
+                  <option value="ALL">All Subjects (Mixed)</option>
+                  <option value="English Language">English Language</option><option value="Mathematics">Mathematics</option><option value="Further Mathematics">Further Mathematics</option><option value="Physics">Physics</option><option value="Chemistry">Chemistry</option><option value="Biology">Biology</option><option value="Agricultural Science">Agricultural Science</option><option value="Marketing">Marketing</option><option value="Commerce">Commerce</option><option value="Civic Education">Civic Education</option><option value="Geography">Geography</option><option value="Computer Studies">Computer Studies</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-xs font-semibold mb-1.5" style="color: var(--text-muted);">Number of Questions</label>
+                <select id="q-count" class="ella-input w-full p-3 text-sm min-h-[44px]">
+                  <option value="5">5 Questions</option>
+                  <option value="10" selected="">10 Questions</option>
+                  <option value="20">20 Questions</option>
+                  <option value="40">40 Questions</option>
+                </select>
               </div>
             </div>
-          </section>
 
-          <!-- Summary KPI Strip -->
-          <section class="grid grid-cols-2 sm:grid-cols-4 gap-3">
-            <div class="ella-card p-4">
-              <p class="text-xs uppercase tracking-wider font-semibold" style="color: var(--text-muted);">Questions Bank</p>
-              <p class="text-2xl font-extrabold mt-1">3631</p>
+            <div class="pt-3 flex flex-wrap gap-3">
+              <button onclick="startQuizFromForm()" class="ella-btn-primary px-6 py-3.5 text-sm min-h-[46px] flex-1 sm:flex-none">
+                Begin Session
+              </button>
+              <button onclick="navigate('theory')" class="ella-btn-ghost px-5 py-3.5 text-sm min-h-[46px]">
+                Switch to Theory Practice
+              </button>
             </div>
-            <div class="ella-card p-4">
-              <p class="text-xs uppercase tracking-wider font-semibold" style="color: var(--text-muted);">Attempted</p>
-              <p class="text-2xl font-extrabold mt-1">0</p>
-            </div>
-            <div class="ella-card p-4">
-              <p class="text-xs uppercase tracking-wider font-semibold" style="color: var(--text-muted);">Accuracy</p>
-              <p class="text-2xl font-extrabold mt-1 text-violet-300">0%</p>
-            </div>
-            <div class="ella-card p-4">
-              <p class="text-xs uppercase tracking-wider font-semibold" style="color: var(--text-muted);">Completed Topics</p>
-              <p class="text-2xl font-extrabold mt-1 text-emerald-400">2</p>
-            </div>
-          </section>
+          </div>
 
-          <!-- Quick Access Grid -->
-          <section class="space-y-3">
-            <h2 class="text-sm font-bold uppercase tracking-wider" style="color: var(--text-muted);">Quick Access</h2>
-            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3">
-              
-                <button onclick="navigate('exams')" class="ella-card ella-card-interactive p-4 text-left flex flex-col gap-3 min-h-[104px] group">
-                  <div class="w-9 h-9 rounded-xl flex items-center justify-center bg-violet-500/10 border border-violet-500/20 text-violet-300 group-hover:bg-violet-600/25 group-hover:text-white transition-colors">
-                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
-                  </div>
-                  <div>
-                    <h3 class="font-semibold text-sm leading-snug text-white">Start Studying</h3>
-                    <p class="text-[11px] mt-0.5 leading-snug" style="color: var(--text-muted);">Jump straight into syllabus topics</p>
-                  </div>
-                </button>
-              
-                <button onclick="navigate('exams')" class="ella-card ella-card-interactive p-4 text-left flex flex-col gap-3 min-h-[104px] group">
-                  <div class="w-9 h-9 rounded-xl flex items-center justify-center bg-violet-500/10 border border-violet-500/20 text-violet-300 group-hover:bg-violet-600/25 group-hover:text-white transition-colors">
-                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path></svg>
-                  </div>
-                  <div>
-                    <h3 class="font-semibold text-sm leading-snug text-white">Choose Examination</h3>
-                    <p class="text-[11px] mt-0.5 leading-snug" style="color: var(--text-muted);">WAEC · NECO · JAMB</p>
-                  </div>
-                </button>
-              
-                <button onclick="navigate('practice-setup')" class="ella-card ella-card-interactive p-4 text-left flex flex-col gap-3 min-h-[104px] group">
-                  <div class="w-9 h-9 rounded-xl flex items-center justify-center bg-violet-500/10 border border-violet-500/20 text-violet-300 group-hover:bg-violet-600/25 group-hover:text-white transition-colors">
-                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"></path></svg>
-                  </div>
-                  <div>
-                    <h3 class="font-semibold text-sm leading-snug text-white">Practice Questions</h3>
-                    <p class="text-[11px] mt-0.5 leading-snug" style="color: var(--text-muted);">3631 questions ready</p>
-                  </div>
-                </button>
-              
-                <button onclick="navigate('practice-setup')" class="ella-card ella-card-interactive p-4 text-left flex flex-col gap-3 min-h-[104px] group">
-                  <div class="w-9 h-9 rounded-xl flex items-center justify-center bg-violet-500/10 border border-violet-500/20 text-violet-300 group-hover:bg-violet-600/25 group-hover:text-white transition-colors">
-                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
-                  </div>
-                  <div>
-                    <h3 class="font-semibold text-sm leading-snug text-white">Mock Examinations</h3>
-                    <p class="text-[11px] mt-0.5 leading-snug" style="color: var(--text-muted);">Timed CBT simulation</p>
-                  </div>
-                </button>
-              
-                <button onclick="navigate('theory')" class="ella-card ella-card-interactive p-4 text-left flex flex-col gap-3 min-h-[104px] group">
-                  <div class="w-9 h-9 rounded-xl flex items-center justify-center bg-violet-500/10 border border-violet-500/20 text-violet-300 group-hover:bg-violet-600/25 group-hover:text-white transition-colors">
-                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"></path></svg>
-                  </div>
-                  <div>
-                    <h3 class="font-semibold text-sm leading-snug text-white">Theory Practice</h3>
-                    <p class="text-[11px] mt-0.5 leading-snug" style="color: var(--text-muted);">Model answers &amp; marking scheme</p>
-                  </div>
-                </button>
-              
-                <button onclick="navigate('ai-tutor')" class="ella-card ella-card-interactive p-4 text-left flex flex-col gap-3 min-h-[104px] group">
-                  <div class="w-9 h-9 rounded-xl flex items-center justify-center bg-violet-500/10 border border-violet-500/20 text-violet-300 group-hover:bg-violet-600/25 group-hover:text-white transition-colors">
-                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"></path></svg>
-                  </div>
-                  <div>
-                    <h3 class="font-semibold text-sm leading-snug text-white">AI Tutor — NYXORA</h3>
-                    <p class="text-[11px] mt-0.5 leading-snug" style="color: var(--text-muted);">Step-by-step explanations</p>
-                  </div>
-                </button>
-              
-                <button onclick="navigate('performance')" class="ella-card ella-card-interactive p-4 text-left flex flex-col gap-3 min-h-[104px] group">
-                  <div class="w-9 h-9 rounded-xl flex items-center justify-center bg-violet-500/10 border border-violet-500/20 text-violet-300 group-hover:bg-violet-600/25 group-hover:text-white transition-colors">
-                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path></svg>
-                  </div>
-                  <div>
-                    <h3 class="font-semibold text-sm leading-snug text-white">My Performance</h3>
-                    <p class="text-[11px] mt-0.5 leading-snug" style="color: var(--text-muted);">0% overall accuracy</p>
-                  </div>
-                </button>
-              
-                <button onclick="navigate('study-plan')" class="ella-card ella-card-interactive p-4 text-left flex flex-col gap-3 min-h-[104px] group">
-                  <div class="w-9 h-9 rounded-xl flex items-center justify-center bg-violet-500/10 border border-violet-500/20 text-violet-300 group-hover:bg-violet-600/25 group-hover:text-white transition-colors">
-                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
-                  </div>
-                  <div>
-                    <h3 class="font-semibold text-sm leading-snug text-white">Study Plan</h3>
-                    <p class="text-[11px] mt-0.5 leading-snug" style="color: var(--text-muted);">2 topics completed</p>
-                  </div>
-                </button>
-              
-                <button onclick="navigate('history')" class="ella-card ella-card-interactive p-4 text-left flex flex-col gap-3 min-h-[104px] group">
-                  <div class="w-9 h-9 rounded-xl flex items-center justify-center bg-violet-500/10 border border-violet-500/20 text-violet-300 group-hover:bg-violet-600/25 group-hover:text-white transition-colors">
-                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
-                  </div>
-                  <div>
-                    <h3 class="font-semibold text-sm leading-snug text-white">Study History</h3>
-                    <p class="text-[11px] mt-0.5 leading-snug" style="color: var(--text-muted);">0 sessions saved</p>
-                  </div>
-                </button>
-              
-                <button onclick="navigate('bookmarks')" class="ella-card ella-card-interactive p-4 text-left flex flex-col gap-3 min-h-[104px] group">
-                  <div class="w-9 h-9 rounded-xl flex items-center justify-center bg-violet-500/10 border border-violet-500/20 text-violet-300 group-hover:bg-violet-600/25 group-hover:text-white transition-colors">
-                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 5a2 2 0 012-2h10a2 2 0 012 2v16l-7-3.5L5 21V5z"></path></svg>
-                  </div>
-                  <div>
-                    <h3 class="font-semibold text-sm leading-snug text-white">Bookmarks</h3>
-                    <p class="text-[11px] mt-0.5 leading-snug" style="color: var(--text-muted);">0 saved questions</p>
-                  </div>
-                </button>
-              
-                <button onclick="navigate('notes')" class="ella-card ella-card-interactive p-4 text-left flex flex-col gap-3 min-h-[104px] group">
-                  <div class="w-9 h-9 rounded-xl flex items-center justify-center bg-violet-500/10 border border-violet-500/20 text-violet-300 group-hover:bg-violet-600/25 group-hover:text-white transition-colors">
-                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
-                  </div>
-                  <div>
-                    <h3 class="font-semibold text-sm leading-snug text-white">Revision Notes</h3>
-                    <p class="text-[11px] mt-0.5 leading-snug" style="color: var(--text-muted);">0 personal notes</p>
-                  </div>
-                </button>
-              
-                <button onclick="navigate('offline')" class="ella-card ella-card-interactive p-4 text-left flex flex-col gap-3 min-h-[104px] group">
-                  <div class="w-9 h-9 rounded-xl flex items-center justify-center bg-violet-500/10 border border-violet-500/20 text-violet-300 group-hover:bg-violet-600/25 group-hover:text-white transition-colors">
-                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg>
-                  </div>
-                  <div>
-                    <h3 class="font-semibold text-sm leading-snug text-white">Offline Content</h3>
-                    <p class="text-[11px] mt-0.5 leading-snug" style="color: var(--text-muted);">Cached exam packs</p>
-                  </div>
-                </button>
-              
-                <button onclick="navigate('admin')" class="ella-card ella-card-interactive p-4 text-left flex flex-col gap-3 min-h-[104px] group">
-                  <div class="w-9 h-9 rounded-xl flex items-center justify-center bg-violet-500/10 border border-violet-500/20 text-violet-300 group-hover:bg-violet-600/25 group-hover:text-white transition-colors">
-                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"></path></svg>
-                  </div>
-                  <div>
-                    <h3 class="font-semibold text-sm leading-snug text-white">Admin Manager</h3>
-                    <p class="text-[11px] mt-0.5 leading-snug" style="color: var(--text-muted);">Add / Import / Verify JSON &amp; CSV</p>
-                  </div>
-                </button>
-              
-                <button onclick="navigate('settings')" class="ella-card ella-card-interactive p-4 text-left flex flex-col gap-3 min-h-[104px] group">
-                  <div class="w-9 h-9 rounded-xl flex items-center justify-center bg-violet-500/10 border border-violet-500/20 text-violet-300 group-hover:bg-violet-600/25 group-hover:text-white transition-colors">
-                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"></path></svg>
-                  </div>
-                  <div>
-                    <h3 class="font-semibold text-sm leading-snug text-white">Settings &amp; Themes</h3>
-                    <p class="text-[11px] mt-0.5 leading-snug" style="color: var(--text-muted);">8 dark themes</p>
-                  </div>
-                </button>
-              
+          <div class="ella-card p-6 space-y-3">
+            <h3 class="text-lg font-bold">Endless Practice (works offline)</h3>
+            <p class="text-xs" style="color: var(--text-muted);">Calculation subjects never run out. Other subjects use your bank with weak-topic weighting from your history.</p>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+              <div>
+                <label class="block text-xs font-semibold mb-1" style="color: var(--text-muted);">Subject</label>
+                <select id="endless-subject" onchange="updateEndlessTopics()" class="ella-input w-full p-3 text-sm">
+                  <option value="English Language">English Language</option><option value="Mathematics">Mathematics ∞</option><option value="Further Mathematics">Further Mathematics ∞</option><option value="Physics">Physics ∞</option><option value="Chemistry">Chemistry ∞</option><option value="Biology">Biology</option><option value="Agricultural Science">Agricultural Science</option><option value="Marketing">Marketing</option><option value="Commerce">Commerce ∞</option><option value="Civic Education">Civic Education</option><option value="Geography">Geography</option><option value="Computer Studies">Computer Studies ∞</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-xs font-semibold mb-1" style="color: var(--text-muted);">Difficulty</label>
+                <select id="endless-diff" class="ella-input w-full p-3 text-sm">
+                  <option value="Mixed">Mixed</option>
+                  <option value="Easy">Easy</option>
+                  <option value="Medium">Medium</option>
+                  <option value="Hard">Hard</option>
+                  <option value="Brutal">Brutal</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-xs font-semibold mb-1" style="color: var(--text-muted);">Topic</label>
+                <select id="endless-topic" class="ella-input w-full p-3 text-sm"><option value="ALL">All topics (weak topics prioritised)</option><option value="Comprehension">Comprehension</option><option value="Summary Writing">Summary Writing</option><option value="Synonyms &amp; Antonyms">Synonyms &amp; Antonyms</option><option value="Concord &amp; Tenses">Concord &amp; Tenses</option><option value="Idioms &amp; Figures of Speech">Idioms &amp; Figures of Speech</option><option value="Punctuation &amp; Spelling">Punctuation &amp; Spelling</option><option value="Phrasal Verbs &amp; Vocabulary">Phrasal Verbs &amp; Vocabulary</option><option value="Oral English">Oral English</option><option value="Word Classes &amp; Clauses">Word Classes &amp; Clauses</option><option value="Register &amp; Vocabulary">Register &amp; Vocabulary</option><option value="Essay &amp; Letter Writing">Essay &amp; Letter Writing</option></select>
+              </div>
             </div>
-          </section>
+            <button onclick="startEndless()" class="ella-btn-primary px-6 py-3 text-sm">Start Endless</button>
+          </div>
+
+          <!-- AI Objective Question Generator -->
+          <div class="ella-card p-6 space-y-4 border border-violet-500/30">
+            <div class="flex items-center justify-between gap-2">
+              <div>
+                <h3 class="text-lg font-bold">Get Practice Questions</h3>
+                <p class="text-xs" style="color: var(--text-muted);">Pick a subject and topic and start. Works offline from the built-in bank. AI extras are used only if you switch AI on below.</p>
+              </div>
+              <span class="text-[11px] px-2.5 py-1 rounded-full ella-badge shrink-0">Gemini AI</span>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <select id="ai-obj-exam" class="ella-input p-2.5 text-sm min-h-[42px]">
+                <option value="WAEC">WAEC</option>
+                <option value="NECO">NECO</option>
+                <option value="JAMB">JAMB</option>
+              </select>
+              <select id="ai-obj-subject" onchange="nyxFillTopics('ai-obj-subject','ai-obj-topic')" class="ella-input p-2.5 text-sm min-h-[42px]">
+                <option value="English Language">English Language</option><option value="Mathematics">Mathematics</option><option value="Further Mathematics">Further Mathematics</option><option value="Physics">Physics</option><option value="Chemistry">Chemistry</option><option value="Biology">Biology</option><option value="Agricultural Science">Agricultural Science</option><option value="Marketing">Marketing</option><option value="Commerce">Commerce</option><option value="Civic Education">Civic Education</option><option value="Geography">Geography</option><option value="Computer Studies">Computer Studies</option>
+              </select>
+              <select id="ai-obj-topic" class="ella-input p-2.5 text-sm min-h-[42px]"><option value="">Any topic</option><option value="Comprehension">Comprehension</option><option value="Summary Writing">Summary Writing</option><option value="Synonyms &amp; Antonyms">Synonyms &amp; Antonyms</option><option value="Concord &amp; Tenses">Concord &amp; Tenses</option><option value="Idioms &amp; Figures of Speech">Idioms &amp; Figures of Speech</option><option value="Punctuation &amp; Spelling">Punctuation &amp; Spelling</option><option value="Phrasal Verbs &amp; Vocabulary">Phrasal Verbs &amp; Vocabulary</option><option value="Oral English">Oral English</option><option value="Word Classes &amp; Clauses">Word Classes &amp; Clauses</option><option value="Register &amp; Vocabulary">Register &amp; Vocabulary</option><option value="Essay &amp; Letter Writing">Essay &amp; Letter Writing</option></select>
+              <select id="ai-obj-count" class="ella-input p-2.5 text-sm min-h-[42px]">
+                <option value="3">3 Questions</option>
+                <option value="5" selected="">5 Questions</option>
+                <option value="10">10 Questions</option>
+              </select>
+            </div>
+            <div class="flex items-center justify-between gap-3 p-3 rounded-xl border" style="border-color: var(--border-color); background: var(--bg-primary);">
+        <div class="min-w-0"><p class="text-sm font-semibold">Use Gemini AI for new questions</p><p class="text-[11px] mt-0.5" style="color: var(--text-muted);">Off: built-in questions only, no data used</p></div>
+        <button type="button" role="switch" aria-checked="false" aria-label="Use Gemini AI for new questions" onclick="setUseAI(true)" class="nyx-switch "></button>
+      </div>
+            <button id="ai-obj-btn" onclick="generateAIObjectiveQuestions()" class="ella-btn-primary px-5 py-2.5 text-sm min-h-[42px]">
+              Get Questions
+            </button>
+          </div>
         </div>
       </main>
     </div>
@@ -574,11 +495,11 @@ header{padding-top:env(safe-area-inset-top)}nav.fixed.bottom-0{padding-bottom:en
   <!-- Mobile Bottom Navigation Bar -->
   <nav class="lg:hidden fixed bottom-0 inset-x-0 z-30 ella-surface border-t" aria-label="Primary Mobile Navigation">
     <div class="grid grid-cols-5 h-16">
-      <button onclick="navigate('dashboard')" data-mnav="dashboard" aria-label="Home" class="mnav-btn flex flex-col items-center justify-center gap-0.5 text-[11px] font-medium min-h-[48px]" style="color: rgb(167, 139, 250);">
+      <button onclick="navigate('dashboard')" data-mnav="dashboard" aria-label="Home" class="mnav-btn flex flex-col items-center justify-center gap-0.5 text-[11px] font-medium min-h-[48px]" style="color: var(--text-muted);">
         <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path></svg>
         <span>Home</span>
       </button>
-      <button onclick="navigate('practice-setup')" data-mnav="practice-setup" aria-label="Practice" class="mnav-btn flex flex-col items-center justify-center gap-0.5 text-[11px] font-medium min-h-[48px]" style="color: var(--text-muted);">
+      <button onclick="navigate('practice-setup')" data-mnav="practice-setup" aria-label="Practice" class="mnav-btn flex flex-col items-center justify-center gap-0.5 text-[11px] font-medium min-h-[48px]" style="color: rgb(167, 139, 250);">
         <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"></path></svg>
         <span>Practice</span>
       </button>
@@ -12239,6 +12160,7 @@ function renderLiveRoom(){
   if (LR.code) { setTimeout(lrShell,0); return '<div id="lr-root" class="max-w-xl mx-auto"></div>'; }
   const ok = lrCfgOK();
   const nick = escapeHTML(LS.getItem('nyx_nick') || '');
+  if (ok) setTimeout(lrLoadActive, 60);
   return `
   <div id="lr-root" class="max-w-xl mx-auto space-y-4">
     <div>
@@ -12252,11 +12174,63 @@ function renderLiveRoom(){
       <label for="lr-code" class="text-sm font-semibold">Room code</label>
       <input id="lr-code" maxlength="8" placeholder="e.g. K7P2Q" autocomplete="off" autocapitalize="characters" class="ella-input w-full px-3.5 py-3 text-base min-h-[48px] uppercase tracking-widest" />
       <button onclick="lrJoin()" ${ok?'':'disabled'} class="ella-btn-primary w-full px-4 py-3 text-base min-h-[48px] ${ok?'':'opacity-50'}">Join Room</button>
+      <div class="pt-2 border-t border-white/10 space-y-2">
+        <div class="text-sm font-semibold">Or create your own room</div>
+        <input id="lr-name" maxlength="24" placeholder="Room name, e.g. JAMB Physics Crew" autocomplete="off" class="ella-input w-full px-3.5 py-3 text-base min-h-[48px]" />
+        <label class="flex items-center gap-2 text-sm min-h-[36px]"><input type="checkbox" id="lr-perm" /> Keep this room open permanently</label>
+      </div>
       <button onclick="lrCreate()" ${ok?'':'disabled'} class="ella-btn-ghost w-full px-4 py-3 text-base min-h-[48px] ${ok?'':'opacity-50'}">+ Create Room</button>
       <p id="lr-msg" class="text-sm" role="alert" style="color:#f87171;"></p>
     </div>
+    ${LS.getItem('nyx_lastroom') ? `<div class="ella-card p-3 flex items-center justify-between gap-2"><div><div class="text-xs" style="color: var(--text-muted);">Your last room</div><div class="font-bold tracking-widest">${escapeHTML(LS.getItem('nyx_lastroom'))}</div></div><button onclick="lrJoinActive('${escapeHTML(LS.getItem('nyx_lastroom'))}')" ${ok?'':'disabled'} class="ella-btn-primary px-4 text-sm min-h-[44px] ${ok?'':'opacity-50'}">Rejoin</button></div>` : ''}
+    <div class="ella-card p-4 space-y-2">
+      <div class="flex items-center justify-between"><div class="text-sm font-semibold">Active rooms</div><button onclick="lrLoadActive()" class="ella-btn-ghost px-3 text-xs min-h-[40px]">Refresh</button></div>
+      <div id="lr-active" class="space-y-2"><p class="text-xs" style="color: var(--text-muted);">${ok?'Looking for active rooms…':'Rooms will show here once live rooms are on.'}</p></div>
+    </div>
     <div class="ella-card p-4 text-xs" style="color: var(--text-muted);">Be kind. Never share your phone number or full name. Hosts can remove people, and anyone can report a message.</div>
   </div>`;
+}
+async function lrDeleteRoom(){
+  if(!LR.host || !confirm('Delete this room for everyone? Its chat and scores will be removed.')) return;
+  const code=LR.code;
+  try { await LR.db.ref('roomList/'+code).remove(); } catch(e){}
+  try { await LR.db.ref('rooms/'+code).remove(); } catch(e){}
+  try { if (LS.getItem('nyx_lastroom')===code && LS.removeItem) LS.removeItem('nyx_lastroom'); } catch(e){}
+  lrLeave(true);
+  showToast('Room deleted.','success');
+}
+async function lrLoadActive(){
+  const box=document.getElementById('lr-active'); if(!box) return;
+  if(!lrCfgOK()) return;
+  box.innerHTML='<p class="text-xs" style="color: var(--text-muted);">Looking for rooms…</p>';
+  try {
+    await lrInit();
+    const snap=await LR.db.ref('roomList').orderByChild('created').limitToLast(40).once('value');
+    const arr=[]; snap.forEach(c=>{ arr.push(Object.assign({code:c.key}, c.val())); });
+    const cutoff=Date.now()-24*3600*1000; const live=[];
+    await Promise.all(arr.filter(r=>r.perm || (r.created||0)>cutoff).map(async r=>{
+      try {
+        const ms=await LR.db.ref('rooms/'+r.code+'/members').once('value');
+        if(!ms.exists() && !r.perm) return;
+        const v=ms.val()||{}; const on=Object.values(v).filter(m=>m&&m.online).length;
+        if(on>0 || r.perm) live.push(Object.assign({}, r, {on}));
+      } catch(e){}
+    }));
+    live.sort((a,b)=>((b.perm?1:0)-(a.perm?1:0)) || (b.on-a.on) || ((b.created||0)-(a.created||0)));
+    const el=document.getElementById('lr-active'); if(!el) return;
+    if(!live.length){ el.innerHTML='<p class="text-xs" style="color: var(--text-muted);">No rooms right now. Create one and others will see it here.</p>'; return; }
+    el.innerHTML=live.map(r=>`<div class="flex items-center justify-between gap-2 py-1"><div class="text-sm" style="min-width:0;"><div class="font-semibold" style="word-break:break-word;">${r.name?escapeHTML(r.name):'Room '+escapeHTML(r.code)}${r.perm?' <span class="text-[11px]" style="color:#fbbf24;">permanent</span>':''}</div><div class="text-xs" style="color: var(--text-muted);"><span class="tracking-widest">${escapeHTML(r.code)}</span> · host ${escapeHTML(r.host||'?')} · ${r.on?r.on+' online':'empty'}</div></div><button onclick="lrJoinActive('${escapeHTML(r.code)}')" class="ella-btn-primary px-4 text-sm min-h-[44px]">Join</button></div>`).join('');
+  } catch(e){
+    const el=document.getElementById('lr-active'); if(!el) return;
+    const code=String((e&&e.code)||(e&&e.message)||'');
+    el.innerHTML='<p class="text-xs" style="color: var(--text-muted);">'+(/permission/i.test(code)?'The rooms list is not switched on in the database rules yet. You can still join with a code.':'Could not load rooms. You can still join with a code.')+'</p>';
+  }
+}
+function lrJoinActive(code){
+  const inp=document.getElementById('lr-code'); if(inp) inp.value=code;
+  const nk=document.getElementById('lr-nick');
+  if(nk && lrCleanNick(nk.value).length<2){ lrErr('Type your nickname first, then tap Join again.'); try{nk.focus();}catch(e){} return; }
+  lrJoin();
 }
 function lrErr(m){ const e=document.getElementById('lr-msg'); if(e) e.textContent=m; else showToast(m,'error'); }
 function lrReadNick(){ const n=lrCleanNick((document.getElementById('lr-nick')||{}).value); if(n.length<2){ lrErr('Enter a nickname of at least 2 letters or numbers.'); return null; } LS.setItem('nyx_nick', n); return n; }
@@ -12272,6 +12246,13 @@ async function lrCreate(){
       made = r.committed;
     }
     if (!made) throw new Error('Could not create a room. Try again.');
+    try {
+      const nmEl=document.getElementById('lr-name'), pmEl=document.getElementById('lr-perm');
+      const nm=String((nmEl&&nmEl.value)||'').replace(/[^A-Za-z0-9 _\-]/g,'').replace(/\s+/g,' ').trim().slice(0,24);
+      const perm=!!(pmEl&&pmEl.checked);
+      LR.db.ref('roomList/'+code).set({ host:nick, hostUid:LR.uid, name:nm, perm, created:Date.now() }).catch(()=>{});
+      LR.name=nm;
+    } catch(e2){}
     await lrEnter(code, nick, true);
   } catch(e){ lrErr(e.message || 'Something went wrong.'); }
   LR.busy=false;
@@ -12287,12 +12268,14 @@ async function lrJoin(){
 }
 async function lrEnter(code, nick, asHost){
   const room = await LR.db.ref('rooms/'+code).once('value');
-  if (!room.exists()) throw new Error('Room not found. Check the code.');
+  if (!room.exists()) { if (LS.getItem('nyx_lastroom')===code) LS.removeItem && LS.removeItem('nyx_lastroom'); throw new Error('Room not found. Check the code.'); }
   const rv = room.val();
   if ((rv.kicked||{})[LR.uid]) throw new Error('You were removed from this room.');
-  if (Object.keys(rv.members||{}).length >= 30 && !(rv.members||{})[LR.uid]) throw new Error('This room is full (30 people).');
+  if (Object.values(rv.members||{}).filter(m=>m&&m.online).length >= 30 && !(rv.members||{})[LR.uid]) throw new Error('This room is full (30 people).');
   const taken = Object.entries(rv.members||{}).some(([u,m]) => u!==LR.uid && m.online && String(m.nick).toLowerCase()===nick.toLowerCase());
   if (taken) throw new Error('That nickname is taken in this room. Pick another.');
+  LS.setItem('nyx_lastroom', code);
+  try { const rl=await LR.db.ref('roomList/'+code).once('value'); LR.name=(rl.val()||{}).name||''; } catch(e3){ LR.name=LR.name||''; }
   LR.code=code; LR.nick=nick; LR.host = (rv.host===LR.uid); LR.tab='chat'; LR.members={}; LR.chat=[]; LR.quiz=null; LR.answers={};
   const me = LR.db.ref('rooms/'+code+'/members/'+LR.uid);
   const old = (rv.members||{})[LR.uid];
@@ -12302,7 +12285,7 @@ async function lrEnter(code, nick, asHost){
   const on = (ref, ev, fn) => { ref.on(ev, fn); LR.refs.push([ref, ev, fn]); };
   on(R('members'), 'value', s => { LR.members = s.val() || {}; lrPaint(); });
   on(R('chat').limitToLast(100), 'value', s => { const a=[]; s.forEach(c => { a.push(Object.assign({k:c.key}, c.val())); }); LR.chat=a; lrPaintChat(); });
-  on(R('quiz'), 'value', s => { const nv=s.val(); if(nv && nv.startedAt!==LR.lastStart){ LR.lastStart=nv.startedAt; LR.answers={}; } LR.quiz = nv; lrPaintQuiz(); });
+  on(R('quiz'), 'value', s => { const nv=s.val(); const key = nv ? (lrMeta(nv).start+'|'+nv.qs.length) : ''; if(key!==LR.lastKey){ LR.lastKey=key; LR.answers={}; } LR.quiz = nv; lrPaintQuiz(); });
   on(R('kicked/'+LR.uid), 'value', s => { if (s.val()) { showToast('You were removed from the room by the host.','error'); lrLeave(true); } });
   LR.timers.push(setInterval(lrTick, 500));
   lrShell();
@@ -12311,7 +12294,7 @@ function lrLeave(silent){
   try { if (LR.db && LR.code) { const o=LR.db.ref('rooms/'+LR.code+'/members/'+LR.uid+'/online'); o.onDisconnect().cancel(); if(!silent) o.set(false); } } catch(e){}
   LR.refs.forEach(([r,ev,fn]) => { try{ r.off(ev,fn); }catch(e){} }); LR.refs=[];
   LR.timers.forEach(clearInterval); LR.timers=[];
-  LR.code=''; LR.host=false; LR.quiz=null; LR.chat=[]; LR.members={}; LR.answers={};
+  LR.code=''; LR.name=''; LR.host=false; LR.quiz=null; LR.chat=[]; LR.members={}; LR.answers={};
   if (state.view==='live-room') renderView();
 }
 function lrShell(){
@@ -12325,8 +12308,8 @@ function lrShell(){
   root.innerHTML = `
     <div class="space-y-3">
       <div class="ella-card p-3 flex items-center justify-between gap-2">
-        <div><div class="text-xs" style="color: var(--text-muted);">Room code</div><div class="text-xl font-bold tracking-widest">${escapeHTML(LR.code)}</div><div id="lr-online" class="text-xs" style="color: var(--text-muted);"></div></div>
-        <div class="flex gap-2"><button onclick="lrCopy()" class="ella-btn-ghost px-3 text-sm min-h-[44px]">Copy</button><button onclick="lrLeave()" class="ella-btn-ghost px-3 text-sm min-h-[44px]">Leave</button></div>
+        <div><div class="text-xs" style="color: var(--text-muted);">${LR.name?escapeHTML(LR.name)+' · ':''}Room code</div><div class="text-xl font-bold tracking-widest">${escapeHTML(LR.code)}</div><div id="lr-online" class="text-xs" style="color: var(--text-muted);"></div></div>
+        <div class="flex gap-2"><button onclick="lrCopy()" class="ella-btn-ghost px-3 text-sm min-h-[44px]">Copy</button><button onclick="lrLeave()" class="ella-btn-ghost px-3 text-sm min-h-[44px]">Leave</button>${LR.host?'<button onclick="lrDeleteRoom()" class="ella-btn-ghost px-3 text-sm min-h-[44px]" style="color:#f87171;">Delete</button>':''}</div>
       </div>
       <div class="flex gap-2">${tabBtn('chat','Chat')}${tabBtn('quiz','Live Quiz')}${tabBtn('people','People')}</div>
       <div class="ella-card p-3">${body}</div>
@@ -12379,6 +12362,7 @@ async function lrKick(u){
   catch(e){ showToast('Could not remove. Try again.','error'); }
 }
 function lrSubjects(){ return [...new Set(state.questions.map(q=>q.subject))].sort(); }
+function lrMeta(q){ const p=String((q&&q.subject)||'').split('|'); return { subject:p[0]||'', exam:p[1]||'All', mark:p[2]==='end'?'end':'instant', start:parseInt(p[3]||'0',10)||0 }; }
 async function lrStartQuiz(){
   if(!LR.host) return;
   const subj=(document.getElementById('lr-subj')||{}).value;
@@ -12396,10 +12380,12 @@ async function lrStartQuiz(){
   const qs=picked.map(q=>({ q:String(q.question).slice(0,400), o:q.options.map(x=>String(x).slice(0,120)), a:q.correctAnswer, e:String(q.explanation||'').slice(0,300) }));
   const dur=25;
   try {
-    await LR.db.ref('rooms/'+LR.code+'/answers').remove();
-    await LR.db.ref('rooms/'+LR.code+'/quiz').set({ qs, idx:0, dur, status:'running', subject:subj, exam, mark, tallied:false, startedAt: Date.now(), endsAt: lrNow()+dur*1000+500 });
-    await Promise.all(Object.keys(LR.members).map(u=>LR.db.ref('rooms/'+LR.code+'/members/'+u+'/score').set(0)));
-  } catch(e){ showToast('Could not start the quiz.','error'); }
+    try { await LR.db.ref('rooms/'+LR.code+'/answers').remove(); } catch(e0){}
+    const startAt = lrNow();
+    await LR.db.ref('rooms/'+LR.code+'/quiz').set({ qs, idx:0, dur, status:'running', subject:subj+'|'+exam+'|'+mark+'|'+startAt, endsAt: startAt+dur*1000+500 });
+    LR.tallyKey='';
+    try { await Promise.all(Object.keys(LR.members).map(u=>LR.db.ref('rooms/'+LR.code+'/members/'+u+'/score').set(0))); } catch(e1){}
+  } catch(e){ showToast('Could not start the quiz: '+String((e&&e.code)||(e&&e.message)||'unknown').slice(0,80),'error'); }
 }
 async function lrEndQuiz(){
   if(!LR.host) return;
@@ -12412,7 +12398,7 @@ async function lrEndQuiz(){
 function lrTick(){
   if (LR.tab==='quiz') lrPaintQuiz();
   const q=LR.quiz; if(!LR.host || !q) return;
-  if(q.status==='done'){ if(q.mark==='end' && !q.tallied) lrTally(q); return; }
+  if(q.status==='done'){ const m=lrMeta(q); if(m.mark==='end' && LR.tallyKey!==String(m.start)){ LR.tallyKey=String(m.start); lrTally(q); } return; }
   if(q.status!=='running') return;
   if (lrNow() > q.endsAt + 4000 && !LR.advancing){
     LR.advancing=true;
@@ -12421,7 +12407,8 @@ function lrTick(){
   }
 }
 async function lrTally(q){
-  if(!LR.host || !q || q.tallied) return;
+  if(!LR.host || !q) return;
+  const st=lrMeta(q).start;
   try {
     const snap=await LR.db.ref('rooms/'+LR.code+'/answers').once('value');
     const all=snap.val()||{};
@@ -12430,12 +12417,11 @@ async function lrTally(q){
     Object.keys(all).forEach(k=>{
       const idx=parseInt(k,10); const qq=q.qs[idx]; if(!qq) return;
       Object.entries(all[k]||{}).forEach(([u,a])=>{
-        if(a && a.c===qq.a) totals[u]=(totals[u]||0)+100;
+        if(a && a.c===qq.a && (!st || (a.t||0)>=st-2000)) totals[u]=(totals[u]||0)+100;
       });
     });
     const updates={};
     Object.keys(totals).forEach(u=>{ updates['rooms/'+LR.code+'/members/'+u+'/score']=totals[u]; });
-    updates['rooms/'+LR.code+'/quiz/tallied']=true;
     await LR.db.ref().update(updates);
   } catch(e){}
 }
@@ -12471,23 +12457,23 @@ function lrPaintQuiz(){
   }
   const cur=q.qs[q.idx]; const left=Math.max(0,Math.ceil((q.endsAt-lrNow())/1000)); const open=lrNow()<q.endsAt;
   const mine=(LR.answers[q.idx]);
-  const reveal = !open && q.mark!=='end';
+  const meta=lrMeta(q); const reveal = !open && meta.mark!=='end';
   const opts=cur.o.map((t,i)=>{
     let cls='ella-btn-ghost'; let mark='';
     if(reveal){ if(i===cur.a){cls='ella-btn-primary'; mark=' ✓ Correct';} else if(mine===i){mark=' ✗ Your answer';} }
     else if(mine===i){ cls='ella-btn-primary'; mark=' (locked in)'; }
     return `<button ${(!open||mine!==undefined)?'disabled':''} onclick="lrAnswer(${q.idx},${i})" class="${cls} w-full text-left px-4 py-3 text-base min-h-[48px]">${String.fromCharCode(65+i)}. ${escapeHTML(t)}${mark}</button>`;}).join('<div class="h-2"></div>');
   box.innerHTML=`<div class="flex justify-between text-sm mb-1"><span>Question ${q.idx+1} of ${q.qs.length}</span><b>${open?left+'s':'Time up'}</b></div>
-    <div class="text-[11px] mb-2" style="color: var(--text-muted);">${escapeHTML(q.exam||'All')} · ${escapeHTML(q.subject||'')} · ${q.mark==='end'?'marked at the end':'marked as we go'}</div>
+    <div class="text-[11px] mb-2" style="color: var(--text-muted);">${escapeHTML(meta.exam)} · ${escapeHTML(meta.subject)} · ${meta.mark==='end'?'marked at the end':'marked as we go'}</div>
     <div class="font-semibold mb-3" style="word-break:break-word;">${escapeHTML(cur.q)}</div>${opts}
-    ${reveal&&cur.e?`<p class="text-xs mt-3" style="color: var(--text-muted);">${escapeHTML(cur.e)}</p>`:''}${q.mark==='end'?'<p class="text-xs mt-3" style="color: var(--text-muted);">Scores stay hidden until the last question.</p>':lrBoard()}
+    ${reveal&&cur.e?`<p class="text-xs mt-3" style="color: var(--text-muted);">${escapeHTML(cur.e)}</p>`:''}${meta.mark==='end'?'<p class="text-xs mt-3" style="color: var(--text-muted);">Scores stay hidden until the last question.</p>':lrBoard()}
     ${LR.host?'<button onclick="lrEndQuiz()" class="ella-btn-ghost w-full mt-3 px-4 py-2 min-h-[44px] text-xs">End quiz</button>':''}`;
 }
 async function lrAnswer(idx, choice){
   const q=LR.quiz; if(!q||q.idx!==idx||LR.answers[idx]!==undefined||lrNow()>=q.endsAt) return;
   LR.answers[idx]=choice; lrPaintQuiz();
   const right = choice===q.qs[idx].a; const secs=Math.max(0,(q.endsAt-lrNow())/1000);
-  const pts = q.mark==='end' ? 0 : (right ? 100 + Math.round(secs*4) : 0);
+  const pts = lrMeta(q).mark==='end' ? 0 : (right ? 100 + Math.round(secs*4) : 0);
   try {
     await LR.db.ref('rooms/'+LR.code+'/answers/'+idx+'/'+LR.uid).set({ c:choice, t:firebase.database.ServerValue.TIMESTAMP });
     if(pts) await LR.db.ref('rooms/'+LR.code+'/members/'+LR.uid+'/score').transaction(s=>(s||0)+pts);
